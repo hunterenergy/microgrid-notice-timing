@@ -34,7 +34,7 @@ New results are saved in `outputs/`.
 
 ## Run the LLM again
 
-Use **your own** Volcengine Ark API key and an account with access to `deepseek-v4-pro-260425`. No author API key is included. Set `ARK_API_KEY` in your environment:
+Use **your own**  API key and an account with access to LLM.  Set `ARK_API_KEY` in your environment:
 
 ```bash
 export ARK_API_KEY="YOUR_OWN_API_KEY"
