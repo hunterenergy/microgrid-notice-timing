@@ -5,6 +5,7 @@ from concurrent.futures import ProcessPoolExecutor,as_completed
 import argparse,csv,hashlib,importlib.util,json,math,sys,time,traceback
 ROOT=Path(__file__).resolve().parents[4];HERE=Path(__file__).resolve().parent
 COMBINED=HERE.parent;SOURCE=ROOT/'runs/R6/confirmation'
+SEMANTIC_CACHE=ROOT/'shared/semantic_cache_independent.json'
 sys.path.insert(0,str(COMBINED));sys.path.insert(0,str(ROOT))
 def read(p):return json.loads(p.read_text(encoding='utf-8'))
 def safe(x):
@@ -20,8 +21,20 @@ def csvwrite(p,rows):
     with p.open('w',encoding='utf-8',newline='') as f:
         w=csv.DictWriter(f,fieldnames=list(dict.fromkeys(k for r in rows for k in r)));w.writeheader();w.writerows(rows)
 def inputs():
-    return (read(ROOT/'runs/R6/config.json')['experiment'],read(SOURCE/'profiles.json'),read(ROOT/'shared/scenes.json'),
-        read(ROOT/'shared/semantic_cache_independent.json'),read(ROOT/'runs/R2/independent_text/notices.json'))
+    protocol=read(ROOT/'runs/R6/config.json')['experiment']
+    profiles=read(SOURCE/'profiles.json');scenes=read(ROOT/'shared/scenes.json')
+    semantic=read(SEMANTIC_CACHE);notices=read(ROOT/'runs/R2/independent_text/notices.json')
+    if not isinstance(semantic,dict) or set(semantic)!={n['id'] for n in notices}:
+        raise ValueError('Semantic cache must contain one result per notice ID')
+    directory={s['id'] for s in scenes}
+    for notice in notices:
+        item=semantic[notice['id']]
+        ids=item.get('plausible') if isinstance(item,dict) else None
+        allowed=set(notice['candidates']) & directory
+        if (not isinstance(ids,list) or not ids or not all(isinstance(x,str) for x in ids)
+                or len(ids)!=len(set(ids)) or not set(ids)<=allowed or item.get('id')!=notice['id']):
+            raise ValueError('Empty, duplicate, or invalid candidates for '+notice['id'])
+    return protocol,profiles,scenes,semantic,notices
 
 def analytic_checks(profile,scene,e0,cfg):
     p=ROOT/'runs/R6/combined_v1/energy_check.py'

@@ -133,24 +133,34 @@ def smoke(path):
                       "failure_stage": result["acceptance"]["failure_stage"], "api_calls": 0}))
 
 
-def group_worker(profile, energy, output):
+def group_worker(profile, energy, output, semantic_cache=None):
     run = load_module("network_experiment_worker", HERE / "run.py")
     run.HERE = Path(output)
+    if semantic_cache is not None:
+        run.SEMANTIC_CACHE = Path(semantic_cache)
     try:
         return run.worker(profile, energy)
     except Exception as error:
         return run.record_group_exception(profile, energy, repr(error))
 
 
-def execute(path, jobs):
+def execute(path, jobs, semantic_cache=None):
+    if semantic_cache is not None:
+        semantic_cache = Path(semantic_cache).resolve()
+        run = load_module("network_experiment_worker", HERE / "run.py")
+        run.SEMANTIC_CACHE = semantic_cache
+        run.inputs()  # Validate custom interpretations before creating output or starting workers.
     output = new_output(path)
+    if semantic_cache is not None:
+        shutil.copyfile(semantic_cache, output / "semantic_cache.json")
+        semantic_cache = str(output / "semantic_cache.json")
     runtime_record(output, "full_confirmation_rerun")
     protocol = read(ROOT / "runs/R6/config.json")["experiment"]
     profiles = read(ROOT / "runs/R6/confirmation/profiles.json")
     for name in ("inventory.json",):
         shutil.copyfile(HERE / name, output / name)
     with ProcessPoolExecutor(max_workers=jobs) as pool:
-        futures = [pool.submit(group_worker, profile, energy, str(output))
+        futures = [pool.submit(group_worker, profile, energy, str(output), semantic_cache)
                    for profile in profiles for energy in protocol["initial_mwh"]]
         for future in as_completed(futures):
             print(json.dumps(future.result()), flush=True)
@@ -167,7 +177,10 @@ if __name__ == "__main__":
     mode.add_argument("--execute", action="store_true", help="Rerun all 96 tasks; potentially slow")
     parser.add_argument("--output", type=Path, help="Fresh output directory; existing directories are refused")
     parser.add_argument("--jobs", type=int, default=2)
+    parser.add_argument("--semantic-cache", type=Path, help="Custom LLM interpretations for --execute")
     args = parser.parse_args()
+    if args.semantic_cache is not None and not args.execute:
+        parser.error("--semantic-cache requires --execute")
     if args.jobs < 1:
         parser.error("--jobs must be positive")
     if args.extract:
@@ -175,6 +188,6 @@ if __name__ == "__main__":
     elif args.smoke:
         smoke(args.output or ROOT / "outputs/network-smoke")
     elif args.execute:
-        execute(args.output or ROOT / "outputs/network-rerun", args.jobs)
+        execute(args.output or ROOT / "outputs/network-rerun", args.jobs, args.semantic_cache)
     else:
         verify()

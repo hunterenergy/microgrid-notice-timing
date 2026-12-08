@@ -10,6 +10,7 @@ OUT=BASE_OUT
 sys.path.insert(0,str(ROOT))
 from shared.dispatch_v3 import plan_tree,evaluate_tree_path
 from shared.dispatch_v2 import plan_policy,evaluate_policy_v2
+from runs.R3.confirmation.run_confirmation import load_parser_sets
 
 
 def read(p):return json.loads(Path(p).read_text(encoding='utf-8'))
@@ -26,6 +27,7 @@ def main():
     args_parser=argparse.ArgumentParser()
     args_parser.add_argument('--battery-cost',type=float,choices=[190.,760.],required=True)
     args_parser.add_argument('--output',type=Path,default=None)
+    args_parser.add_argument('--parser-status',type=Path,help='Evaluate new LLM sets instead of the frozen parser CSV')
     args=args_parser.parse_args()
     OUT=(args.output or ROOT/'outputs/R3'/f'battery_{int(args.battery_cost)}').resolve()
     OUT.mkdir(parents=True,exist_ok=True)
@@ -35,16 +37,16 @@ def main():
     profiles=read(BASE_OUT/'profiles.json')
     allscenes=read(ROOT/'shared/scenes.json');scenes={s['id']:s for s in allscenes};directory=list(scenes)
     notices=read(ROOT/'runs/R2/independent_text/notices.json')
-    parsers=pd.read_csv(ROOT/'runs/R2/confirmation/parser_status.csv')
-    modelsets={r.notice_id:r.chosen.split('|') for r in parsers.itertuples() if r.information_set=='llm_set'}
+    modelsets=load_parser_sets(args.parser_status or ROOT/'runs/R2/confirmation/parser_status.csv',notices,directory)
     assert sorted(n['id'] for n in notices)==sorted(settings['notice_ids'])
     assert [p['date'] for p in profiles]==settings['dates']
-    assert modelsets['X07']==directory,'Original schema fallback must remain full set'
+    if args.parser_status is None:
+        assert modelsets['X07']==directory,'Original schema fallback must remain full set'
     rows=[];plans=[];traces={};coverage=[];repro=[];monotonic=[]
     for notice in notices:
         nid=notice['id'];gold=sorted(notice['gold_plausible'],key=directory.index);pred=modelsets[nid]
         coverage.append({'notice_id':nid,'predicted_ids':'|'.join(pred),'gold_ids':'|'.join(gold),
-                         'all_gold_covered':set(gold)<=set(pred),'original_schema_fallback':nid=='X07'})
+                         'all_gold_covered':set(gold)<=set(pred),'original_schema_fallback':args.parser_status is None and nid=='X07'})
         for p in profiles:
             for initial in settings['initial_mwh']:
                 episode=f"{p['id']}|E{initial}|{nid}"
@@ -133,7 +135,7 @@ def main():
     pd.DataFrame(undefined).to_csv(OUT/'undefined_four_cell_pairs.csv',index=False)
     contrast_columns=[c for c in pair.columns if c.endswith(('_full_reveal','_history','_increase')) and not c.startswith('same_reliability')]
     differences=[];strata=[];episode_pairs=[]
-    for method,g in pair.groupby('method',sort=False):
+    for method,g in (pair.groupby('method',sort=False) if not pair.empty else []):
         for wname in settings['weights']:
             weights=g['weight_'+wname].to_numpy();denom=weights.sum()
             differences.append({'method':method,'weight_scheme':wname,'comparable_paths':len(g),'comparable_episodes':g.episode_id.nunique(),
@@ -146,7 +148,7 @@ def main():
                     row[metric]=float(np.average(z[metric],weights=w))
                     row[metric+'_whole_sample_contribution']=float(np.sum(z[metric]*w)/denom)
                 strata.append(row)
-    for (episode,method),g in pair.groupby(['episode_id','method'],sort=False):
+    for (episode,method),g in (pair.groupby(['episode_id','method'],sort=False) if not pair.empty else []):
         for wname in settings['weights']:
             weights=g['weight_'+wname].to_numpy()
             if not np.isclose(weights.sum(),1):continue
@@ -156,8 +158,10 @@ def main():
     pd.DataFrame(differences).to_csv(OUT/'difference_in_differences.csv',index=False)
     pd.DataFrame(strata).to_csv(OUT/'stratified_differences.csv',index=False)
     pd.DataFrame(episode_pairs).to_csv(OUT/'paired_episode.csv',index=False)
-    zero=pair[pair.notice_id=='X07']
-    maxzero=float(np.max(np.abs(zero[contrast_columns].to_numpy())))
+    maxzero=None
+    if args.parser_status is None:
+        zero=pair[pair.notice_id=='X07']
+        maxzero=float(np.max(np.abs(zero[contrast_columns].to_numpy())))
     successful=[p for p in traces.values() if p['success']]
     r=pd.DataFrame(repro)
     validation={'attempted_plans':len(pf),'infeasible_plans':int((~pf.success).sum()),'evaluated_paths':len(good),
@@ -168,7 +172,7 @@ def main():
                 'max_v2_reproduction_cost_error':float(r.policy_path_vs_v2_recourse_cost_difference.max()),
                 'max_v2_objective_error':float(r.objective_difference.max()),
                 'v2_feasibility_agrees':bool(r.both_success_agree.all()),
-                'X07_llm_equals_full_max_difference':maxzero,'X07_control_passed':maxzero<1e-7,
+                'X07_llm_equals_full_max_difference':maxzero,'X07_control_passed':maxzero<1e-7 if maxzero is not None else None,
                 'objective_monotonicity_passed':all(r['objective_increase_under_history']>=-2e-5 for r in monotonic),
                 'gold_fallback_used':False,'evaluation_reoptimized_future':False,'api_calls':0,'seconds':time.monotonic()-begin}
     validation['v2_reproduction_passed']=validation['max_v2_reproduction_cost_error']<2e-5 and validation['max_v2_objective_error']<2e-5 and validation['v2_feasibility_agrees']
