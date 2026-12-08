@@ -40,4 +40,4 @@ With the first environment and Times New Roman installed:
 python figures/paper/plot_fig3.py
 ```
 
-Replace `3` with any number from `2` to `7`. Figure 1 uses `figures/paper/plot_fig1.jsx` in Adobe Illustrator. Exported figures are in `figures/paper/images/`.
+Replace `3` with any number from `2` to `7`.  Exported figures are in `figures/paper/images/`.
