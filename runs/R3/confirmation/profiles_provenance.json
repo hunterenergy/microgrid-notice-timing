@@ -1,0 +1,22 @@
+{
+  "source": "upstream/processed/hourly_aligned.csv",
+  "source_sha256": "b5c5aacc4175e5ba0013c949fe6f32460a8dbb1380405ea45de2c7ebaee1ad62",
+  "dates": [
+    "2018-03-15",
+    "2018-06-15",
+    "2018-09-15",
+    "2018-12-15"
+  ],
+  "site": "solar3",
+  "pv_origin": "NSRDB_SAM_simulation",
+  "load_origin": "ERCOT_zone_observation_scaled",
+  "numeric_realization": "P50 forecast reused as controlled actual",
+  "tariff": "assumed 00-08:470;08-16:830;16-24:1350 yuan/MWh",
+  "no_external_validation_claim": true,
+  "reproduction_input": "runs/R3/confirmation/profiles.json",
+  "reproduction_requires_original_csv": false,
+  "source_documentation": "https://github.com/PERFORM-Forecasts/documentation",
+  "source_load_actuals": "https://arpa-e-perform.s3.amazonaws.com/ERCOT/2018/Load/Actuals/Zone_level/Zone_Far_West_load_actuals_2018.h5",
+  "source_solar_actuals": "https://arpa-e-perform.s3.amazonaws.com/ERCOT/2018/Solar/Actuals/Site_level/Site_solar3_solar_actuals_2018.h5",
+  "public_data_note": "Only frozen 24-hour numeric extracts are included; source solar series are NSRDB/SAM simulations and load is scaled ERCOT zone observation. Forecast P50 values are reused as controlled actuals; events and notices are synthetic."
+}

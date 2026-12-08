@@ -1,0 +1,29 @@
+{
+  "retrieved_at_utc": "2026-11-12T09:46:25.316151+00:00",
+  "provider": "official MATPOWER GitHub repository",
+  "repository": "https://github.com/MATPOWER/matpower",
+  "commit_lookup_url": "https://api.github.com/repos/MATPOWER/matpower/commits?path=data/case33bw.m&per_page=1",
+  "commit": "1a828c7af590714499284e36ee9c81273388c594",
+  "commit_date": null,
+  "commit_url": "https://github.com/MATPOWER/matpower/commit/1a828c7af590714499284e36ee9c81273388c594",
+  "version": "MATPOWER 8.1",
+  "release_date": "2025-07-12",
+  "revision_verification": "Official release page https://github.com/MATPOWER/matpower/releases/tag/8.1 links the pinned commit",
+  "initial_lookup_result": "GitHub REST commits API returned HTTP 403 rate limit; used official released revision instead",
+  "case": {
+    "url": "https://raw.githubusercontent.com/MATPOWER/matpower/1a828c7af590714499284e36ee9c81273388c594/data/case33bw.m",
+    "local_file": "case33bw_source.m",
+    "sha256": "b40831eeb444669ae876e2996f0dda9f05cd83e81b314b8dfca51e4890cca95d",
+    "bytes": 4866,
+    "etag": "\"4330fb85e38078a355c7b47078da80997e19ed006b047d6ceb3c7560d40a2bac\"",
+    "reference_doi": "10.1109/61.25627"
+  },
+  "license_notice": {
+    "url": "https://raw.githubusercontent.com/MATPOWER/matpower/1a828c7af590714499284e36ee9c81273388c594/LICENSE",
+    "local_file": "MATPOWER_LICENSE_source.txt",
+    "sha256": "5d14c09b3e4f2adf62c0373e6320163697aa4603186f8925c07c6b84201e1750",
+    "case_data_scope": "MATPOWER LICENSE explicitly excludes case data from the software BSD license; retain original case attribution/source, do not label case data BSD."
+  },
+  "format_documentation_url": "https://matpower.org/documentation/ref-manual/legacy/functions/caseformat.html",
+  "power_flow_documentation_url": "https://matpower.org/docs/ref/matpower7.1/lib/runpf.html"
+}

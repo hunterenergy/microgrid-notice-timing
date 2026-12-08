@@ -1,0 +1,207 @@
+{
+  "optimizer": {
+    "solver": {
+      "name": "ECOS",
+      "abstol": 1e-05,
+      "reltol": 1e-10,
+      "feastol": 1e-09,
+      "max_iters": 200
+    },
+    "money_scaling_yuan_per_objective_unit": 1000.0,
+    "tolerances": {
+      "cost_lock_yuan": 0.01,
+      "eens_contract_mwh": 1e-07,
+      "cone_absolute_gap_pu2": 1e-08,
+      "planned_ac_reference_pq_mw_mvar": 1e-05,
+      "planned_ac_voltage_pu": 1e-05,
+      "network_balance_mw_mvar": 1e-06,
+      "actual_device_limit": 1e-06,
+      "path_total_cost_error_yuan": 0.05,
+      "operational_effect_yuan": 1.0,
+      "numerical_effect_yuan": 0.0001
+    },
+    "lexicographic_objectives": [
+      "minimax full source cost including losses",
+      "sum candidate full costs"
+    ],
+    "objective_precision": {
+      "reactive_absolute_gap_mvarh": 0.0001,
+      "internal_cost_lock_yuan": 0.009
+    }
+  },
+  "recovery": {
+    "tolerances": {
+      "cost_lock_yuan": 0.01,
+      "eens_contract_mwh": 1e-07,
+      "cone_absolute_gap_pu2": 1e-08,
+      "planned_ac_reference_pq_mw_mvar": 1e-05,
+      "planned_ac_voltage_pu": 1e-05,
+      "network_balance_mw_mvar": 1e-06,
+      "actual_device_limit": 1e-06,
+      "path_total_cost_error_yuan": 0.05,
+      "operational_effect_yuan": 1.0,
+      "numerical_effect_yuan": 0.0001
+    },
+    "source_sha256": "554816789ba7b421755dab71a83e11575211ad55ea7133b073c40648654c9220"
+  },
+  "method": {
+    "main_numerical_filter": {
+      "statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "native_primal_max": 1e-08,
+      "native_dual_max": 1e-08,
+      "native_gap_yuan_max": 0.01,
+      "finite_actions_required": true,
+      "not_strict_dual_certificate": true
+    },
+    "certificate_rule": "finite optimal/inaccurate point, physically accepted deployment; no cost optimum or gap requirement; numerical EENS interval [0,1e-7]",
+    "refinement": {
+      "maximum_retries": 1,
+      "trigger": "initial complete source has all strict-optimal layers AND old physics/cone/AC audit fails",
+      "feastol": 1e-10,
+      "cost_lock_alone_does_not_trigger": true,
+      "inaccurate_status_alone_does_not_trigger": true,
+      "last_point_used_without_effect_selection": true,
+      "initial_point_preserved": true
+    },
+    "deployment_locks": {
+      "primary": "max(actual path costs)-source first primal <= .01 yuan",
+      "secondary": "sum(actual path costs)-source second primal <= .01 yuan",
+      "certificate_locks_descriptive_only": true
+    },
+    "source_solver_sha256": "f23ba309228dde24f7573dc0bf3be6eac0f859ddf8bbe0a61c55e63e8915430e"
+  },
+  "experiment": {
+    "site": "solar3",
+    "dates": [
+      "2018-03-17",
+      "2018-06-17",
+      "2018-09-17",
+      "2018-12-17"
+    ],
+    "initial_mwh": [
+      0.5,
+      1.5
+    ],
+    "notice_ids": [
+      "X01",
+      "X02",
+      "X03",
+      "X04",
+      "X05",
+      "X06",
+      "X07",
+      "X08",
+      "X09",
+      "X10",
+      "X11",
+      "X12"
+    ],
+    "information_sets": [
+      "llm_set",
+      "full_envelope"
+    ],
+    "filtrations": [
+      "full_reveal",
+      "history"
+    ],
+    "expected_episodes": 96,
+    "expected_logical_main_plans": 384,
+    "expected_single_event_certificates": 64,
+    "weights": {
+      "uniform": {
+        "1": [
+          1.0
+        ],
+        "2": [
+          0.5,
+          0.5
+        ],
+        "3": [
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333
+        ]
+      },
+      "directory_forward": {
+        "1": [
+          1.0
+        ],
+        "2": [
+          0.8,
+          0.2
+        ],
+        "3": [
+          0.6,
+          0.3,
+          0.1
+        ]
+      },
+      "directory_reverse": {
+        "1": [
+          1.0
+        ],
+        "2": [
+          0.2,
+          0.8
+        ],
+        "3": [
+          0.1,
+          0.3,
+          0.6
+        ]
+      }
+    },
+    "config": {
+      "eta": 0.95,
+      "energy_min": 0.4,
+      "energy_max": 1.8,
+      "battery_power": 0.5,
+      "generator_cap": 0.8,
+      "grid_cap": 1.5,
+      "generator_cost": 670.0,
+      "battery_cost": 380.0,
+      "critical_fraction": 0.4,
+      "critical_voll": 20000.0,
+      "noncritical_voll": 2000.0
+    },
+    "predeclared_strata": {
+      "normal_or_grid_late": [
+        "normal",
+        "grid_late"
+      ],
+      "other_paths": "remaining true interpretations"
+    },
+    "tolerances": {
+      "cost_lock_yuan": 0.01,
+      "eens_contract_mwh": 1e-07,
+      "cone_gap_original_10MVA_pu2": 1e-08,
+      "reference_PQ_mw_mvar": 1e-05,
+      "voltage_pu": 1e-05,
+      "physical_balance": 1e-06,
+      "plan_AC_path_cost_yuan": 0.05,
+      "operational_effect_yuan": 1.0,
+      "numerical_effect_yuan": 0.0001
+    },
+    "daytime_windows": {
+      "primary": [
+        6,
+        18
+      ],
+      "secondary": [
+        8,
+        18
+      ],
+      "energy17_boundary": "18:00, end of interval [17:00,18:00)"
+    }
+  },
+  "reference_environment": {
+    "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+    "cvxpy": "1.9.3",
+    "ecos": "2.0.14",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1"
+  }
+}

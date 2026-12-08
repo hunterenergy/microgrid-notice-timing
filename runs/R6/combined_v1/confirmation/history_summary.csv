@@ -1,0 +1,4 @@
+weight,total_tasks,history_pair_defined_tasks,undefined_tasks,mean_V_history_yuan,positive_over1,negative_below_minus1,small_or_zero
+uniform,96,81,15,21.258892115229344,40,0,41
+directory_forward,96,81,15,22.81725907636509,42,0,39
+directory_reverse,96,81,15,20.23304040726817,38,0,43

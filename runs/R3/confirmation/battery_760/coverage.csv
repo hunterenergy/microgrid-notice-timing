@@ -1,0 +1,13 @@
+notice_id,predicted_ids,gold_ids,all_gold_covered,original_schema_fallback
+X01,grid_early|grid_short|grid_long,grid_early|grid_short|grid_long,True,False
+X02,normal|grid_early|gen_early,normal|grid_early|gen_early,True,False
+X03,normal|gen_early|gen_half,normal|gen_early|gen_half,True,False
+X04,normal|grid_late|gen_late,normal|grid_late|gen_late,True,False
+X05,grid_early|grid_late,grid_early|grid_late,True,False
+X06,grid_early|gen_early,grid_early|gen_early,True,False
+X07,normal|grid_early|grid_late|grid_short|grid_long|gen_early|gen_late|gen_half,gen_early|gen_half,True,True
+X08,grid_short|grid_long,grid_short|grid_long,True,False
+X09,grid_short,grid_short,True,False
+X10,normal,normal,True,False
+X11,gen_late,gen_late,True,False
+X12,gen_half,gen_half,True,False

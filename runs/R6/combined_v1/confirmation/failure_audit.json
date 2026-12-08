@@ -1,0 +1,4571 @@
+{
+  "no_new_optimization": true,
+  "certificates": [
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 0.005751171176085143,
+      "source_model_audit_passed": false,
+      "deployment_accepted": true,
+      "max_path_cost_error": 4.916895284350159e-09,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": [
+        0,
+        1e-07
+      ],
+      "group": "solar3_2018-03-17__E0p5",
+      "scene": "normal",
+      "analytically_infeasible": false
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 0.006029657619480133,
+      "source_model_audit_passed": false,
+      "deployment_accepted": true,
+      "max_path_cost_error": 4.020877395391074e-07,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": [
+        0,
+        1e-07
+      ],
+      "group": "solar3_2018-03-17__E0p5",
+      "scene": "grid_early",
+      "analytically_infeasible": false
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 0.0058452021733343875,
+      "source_model_audit_passed": false,
+      "deployment_accepted": true,
+      "max_path_cost_error": 3.3743878911235754e-06,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": [
+        0,
+        1e-07
+      ],
+      "group": "solar3_2018-03-17__E0p5",
+      "scene": "grid_late",
+      "analytically_infeasible": false
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 0.005912155890038134,
+      "source_model_audit_passed": false,
+      "deployment_accepted": true,
+      "max_path_cost_error": 1.820864389157489e-07,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": [
+        0,
+        1e-07
+      ],
+      "group": "solar3_2018-03-17__E0p5",
+      "scene": "grid_short",
+      "analytically_infeasible": false
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 0.005970919745075826,
+      "source_model_audit_passed": false,
+      "deployment_accepted": true,
+      "max_path_cost_error": 2.8934016384958096e-07,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": [
+        0,
+        1e-07
+      ],
+      "group": "solar3_2018-03-17__E0p5",
+      "scene": "grid_long",
+      "analytically_infeasible": false
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 0.005768075651155417,
+      "source_model_audit_passed": false,
+      "deployment_accepted": true,
+      "max_path_cost_error": 2.817117800031523e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": [
+        0,
+        1e-07
+      ],
+      "group": "solar3_2018-03-17__E0p5",
+      "scene": "gen_early",
+      "analytically_infeasible": false
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 8.549935318112947e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 1.3176373598016062e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": [
+        0,
+        1e-07
+      ],
+      "group": "solar3_2018-03-17__E0p5",
+      "scene": "gen_late",
+      "analytically_infeasible": false
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 0.005744779284403921,
+      "source_model_audit_passed": false,
+      "deployment_accepted": true,
+      "max_path_cost_error": 7.399031110167273e-09,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": [
+        0,
+        1e-07
+      ],
+      "group": "solar3_2018-03-17__E0p5",
+      "scene": "gen_half",
+      "analytically_infeasible": false
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 0.005860986263488094,
+      "source_model_audit_passed": false,
+      "deployment_accepted": true,
+      "max_path_cost_error": 4.923040433602873e-09,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": [
+        0,
+        1e-07
+      ],
+      "group": "solar3_2018-03-17__E1p5",
+      "scene": "normal",
+      "analytically_infeasible": false
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 0.005849588042196375,
+      "source_model_audit_passed": false,
+      "deployment_accepted": true,
+      "max_path_cost_error": 1.8144996153209958e-07,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": [
+        0,
+        1e-07
+      ],
+      "group": "solar3_2018-03-17__E1p5",
+      "scene": "grid_early",
+      "analytically_infeasible": false
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 0.005918597739625847,
+      "source_model_audit_passed": false,
+      "deployment_accepted": true,
+      "max_path_cost_error": 1.3535137059162352e-06,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": [
+        0,
+        1e-07
+      ],
+      "group": "solar3_2018-03-17__E1p5",
+      "scene": "grid_late",
+      "analytically_infeasible": false
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 0.005866737987768616,
+      "source_model_audit_passed": false,
+      "deployment_accepted": true,
+      "max_path_cost_error": 2.562569203560767e-07,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": [
+        0,
+        1e-07
+      ],
+      "group": "solar3_2018-03-17__E1p5",
+      "scene": "grid_short",
+      "analytically_infeasible": false
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 0.00588973727020657,
+      "source_model_audit_passed": false,
+      "deployment_accepted": true,
+      "max_path_cost_error": 2.6378766915781115e-07,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": [
+        0,
+        1e-07
+      ],
+      "group": "solar3_2018-03-17__E1p5",
+      "scene": "grid_long",
+      "analytically_infeasible": false
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 0.005862992211896483,
+      "source_model_audit_passed": false,
+      "deployment_accepted": true,
+      "max_path_cost_error": 2.9015369708386982e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": [
+        0,
+        1e-07
+      ],
+      "group": "solar3_2018-03-17__E1p5",
+      "scene": "gen_early",
+      "analytically_infeasible": false
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 0.005758450580477967,
+      "source_model_audit_passed": false,
+      "deployment_accepted": true,
+      "max_path_cost_error": 5.262229786818522e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": [
+        0,
+        1e-07
+      ],
+      "group": "solar3_2018-03-17__E1p5",
+      "scene": "gen_late",
+      "analytically_infeasible": false
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 0.00585678607392145,
+      "source_model_audit_passed": false,
+      "deployment_accepted": true,
+      "max_path_cost_error": 4.477344085477812e-09,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": [
+        0,
+        1e-07
+      ],
+      "group": "solar3_2018-03-17__E1p5",
+      "scene": "gen_half",
+      "analytically_infeasible": false
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 7.824017792695294e-11,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 7.381183566261513e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": [
+        0,
+        1e-07
+      ],
+      "group": "solar3_2018-06-17__E0p5",
+      "scene": "normal",
+      "analytically_infeasible": false
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 1.649248936923547e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 2.641204667143492e-07,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": [
+        0,
+        1e-07
+      ],
+      "group": "solar3_2018-06-17__E0p5",
+      "scene": "grid_early",
+      "analytically_infeasible": false
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 1.2644482929145752e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 9.820416943470921e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": [
+        0,
+        1e-07
+      ],
+      "group": "solar3_2018-06-17__E0p5",
+      "scene": "grid_late",
+      "analytically_infeasible": false
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 7.12334905457793e-11,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 3.993723681633365e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": [
+        0,
+        1e-07
+      ],
+      "group": "solar3_2018-06-17__E0p5",
+      "scene": "grid_short",
+      "analytically_infeasible": false
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 9.087111624480902e-11,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 2.0830943230055e-07,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": [
+        0,
+        1e-07
+      ],
+      "group": "solar3_2018-06-17__E0p5",
+      "scene": "grid_long",
+      "analytically_infeasible": false
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 7.757179642554901e-11,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 4.6715593770374664e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": [
+        0,
+        1e-07
+      ],
+      "group": "solar3_2018-06-17__E0p5",
+      "scene": "gen_early",
+      "analytically_infeasible": false
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 1.2655208912054627e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 2.5785523794882515e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": [
+        0,
+        1e-07
+      ],
+      "group": "solar3_2018-06-17__E0p5",
+      "scene": "gen_late",
+      "analytically_infeasible": false
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 8.473666077623773e-11,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 7.089729775577854e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": [
+        0,
+        1e-07
+      ],
+      "group": "solar3_2018-06-17__E0p5",
+      "scene": "gen_half",
+      "analytically_infeasible": false
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 1.4302898175186894e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 1.5258698007388474e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": [
+        0,
+        1e-07
+      ],
+      "group": "solar3_2018-06-17__E1p5",
+      "scene": "normal",
+      "analytically_infeasible": false
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 1.1277644063940274e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 1.7829856646132957e-07,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": [
+        0,
+        1e-07
+      ],
+      "group": "solar3_2018-06-17__E1p5",
+      "scene": "grid_early",
+      "analytically_infeasible": false
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 2.010610158257467e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 1.463825907838994e-07,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": [
+        0,
+        1e-07
+      ],
+      "group": "solar3_2018-06-17__E1p5",
+      "scene": "grid_late",
+      "analytically_infeasible": false
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 8.173221698242672e-11,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 4.934759790847078e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": [
+        0,
+        1e-07
+      ],
+      "group": "solar3_2018-06-17__E1p5",
+      "scene": "grid_short",
+      "analytically_infeasible": false
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 1.1698216188598363e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 2.4950745662537925e-07,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": [
+        0,
+        1e-07
+      ],
+      "group": "solar3_2018-06-17__E1p5",
+      "scene": "grid_long",
+      "analytically_infeasible": false
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 2.8430342541990727e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 5.192862176963885e-09,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": [
+        0,
+        1e-07
+      ],
+      "group": "solar3_2018-06-17__E1p5",
+      "scene": "gen_early",
+      "analytically_infeasible": false
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 1.7151683677388112e-09,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 1.1285042747070346e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": [
+        0,
+        1e-07
+      ],
+      "group": "solar3_2018-06-17__E1p5",
+      "scene": "gen_late",
+      "analytically_infeasible": false
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 1.3891201941984219e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 1.774026246362156e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": [
+        0,
+        1e-07
+      ],
+      "group": "solar3_2018-06-17__E1p5",
+      "scene": "gen_half",
+      "analytically_infeasible": false
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 2.3710369209456114e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 2.2085709946124185e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": [
+        0,
+        1e-07
+      ],
+      "group": "solar3_2018-09-17__E0p5",
+      "scene": "normal",
+      "analytically_infeasible": false
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 1.5541486166843829e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 2.0104315356136125e-07,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": [
+        0,
+        1e-07
+      ],
+      "group": "solar3_2018-09-17__E0p5",
+      "scene": "grid_early",
+      "analytically_infeasible": false
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 4.921875480897913e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 7.45477127254148e-07,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": [
+        0,
+        1e-07
+      ],
+      "group": "solar3_2018-09-17__E0p5",
+      "scene": "grid_late",
+      "analytically_infeasible": false
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 1.369342495566198e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 8.985651061621642e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": [
+        0,
+        1e-07
+      ],
+      "group": "solar3_2018-09-17__E0p5",
+      "scene": "grid_short",
+      "analytically_infeasible": false
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 3.72123773553069e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 9.084620583276874e-07,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": [
+        0,
+        1e-07
+      ],
+      "group": "solar3_2018-09-17__E0p5",
+      "scene": "grid_long",
+      "analytically_infeasible": false
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 8.608363032819311e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 1.7402890785631577e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": [
+        0,
+        1e-07
+      ],
+      "group": "solar3_2018-09-17__E0p5",
+      "scene": "gen_early",
+      "analytically_infeasible": false
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 7.373951812659693e-11,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 3.476507237253388e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": [
+        0,
+        1e-07
+      ],
+      "group": "solar3_2018-09-17__E0p5",
+      "scene": "gen_late",
+      "analytically_infeasible": false
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 2.284536476009416e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 2.1040484689677295e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": [
+        0,
+        1e-07
+      ],
+      "group": "solar3_2018-09-17__E0p5",
+      "scene": "gen_half",
+      "analytically_infeasible": false
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 7.070936344040143e-11,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 2.7327526437913446e-09,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": [
+        0,
+        1e-07
+      ],
+      "group": "solar3_2018-09-17__E1p5",
+      "scene": "normal",
+      "analytically_infeasible": false
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 1.7076261872485877e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 2.515327365358058e-07,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": [
+        0,
+        1e-07
+      ],
+      "group": "solar3_2018-09-17__E1p5",
+      "scene": "grid_early",
+      "analytically_infeasible": false
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 2.3233205637129828e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 1.8055828777873864e-07,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": [
+        0,
+        1e-07
+      ],
+      "group": "solar3_2018-09-17__E1p5",
+      "scene": "grid_late",
+      "analytically_infeasible": false
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 2.0108501271713909e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 1.3324286204092154e-07,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": [
+        0,
+        1e-07
+      ],
+      "group": "solar3_2018-09-17__E1p5",
+      "scene": "grid_short",
+      "analytically_infeasible": false
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 3.2229274709639523e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 6.979581751631748e-07,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": [
+        0,
+        1e-07
+      ],
+      "group": "solar3_2018-09-17__E1p5",
+      "scene": "grid_long",
+      "analytically_infeasible": false
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 7.543334793608247e-11,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 2.5939647591913856e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": [
+        0,
+        1e-07
+      ],
+      "group": "solar3_2018-09-17__E1p5",
+      "scene": "gen_early",
+      "analytically_infeasible": false
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 5.819966407134662e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 1.694635907681345e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": [
+        0,
+        1e-07
+      ],
+      "group": "solar3_2018-09-17__E1p5",
+      "scene": "gen_late",
+      "analytically_infeasible": false
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 6.855322738511319e-11,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 4.887123030118578e-09,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": [
+        0,
+        1e-07
+      ],
+      "group": "solar3_2018-09-17__E1p5",
+      "scene": "gen_half",
+      "analytically_infeasible": false
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 1.630214310440782e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 1.3239648709251546e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": [
+        0,
+        1e-07
+      ],
+      "group": "solar3_2018-12-17__E0p5",
+      "scene": "normal",
+      "analytically_infeasible": false
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 1.0215699138463516e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 1.420136403921004e-07,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": [
+        0,
+        1e-07
+      ],
+      "group": "solar3_2018-12-17__E0p5",
+      "scene": "grid_early",
+      "analytically_infeasible": false
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 5.507096718636041e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 9.300457951502041e-07,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": [
+        0,
+        1e-07
+      ],
+      "group": "solar3_2018-12-17__E0p5",
+      "scene": "grid_late",
+      "analytically_infeasible": false
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 8.87523307360259e-11,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 5.437762409329745e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": [
+        0,
+        1e-07
+      ],
+      "group": "solar3_2018-12-17__E0p5",
+      "scene": "grid_short",
+      "analytically_infeasible": false
+    },
+    {
+      "accepted": false,
+      "failure_checks": [
+        "source_numerical_filter"
+      ],
+      "source_qualified": false,
+      "source_raw_statuses": [
+        "infeasible"
+      ],
+      "source_cone_gap_pu2": null,
+      "source_model_audit_passed": null,
+      "deployment_accepted": false,
+      "max_path_cost_error": null,
+      "raw_eens": null,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-12-17__E0p5",
+      "scene": "grid_long",
+      "analytically_infeasible": true
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 8.4920030290472e-11,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 1.0019522375735924e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": [
+        0,
+        1e-07
+      ],
+      "group": "solar3_2018-12-17__E0p5",
+      "scene": "gen_early",
+      "analytically_infeasible": false
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 1.5261979250920724e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 2.8149171435245777e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": [
+        0,
+        1e-07
+      ],
+      "group": "solar3_2018-12-17__E0p5",
+      "scene": "gen_late",
+      "analytically_infeasible": false
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 1.6079924902451942e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 1.4606102191460606e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": [
+        0,
+        1e-07
+      ],
+      "group": "solar3_2018-12-17__E0p5",
+      "scene": "gen_half",
+      "analytically_infeasible": false
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 1.4053465612366353e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 2.1409601424801988e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": [
+        0,
+        1e-07
+      ],
+      "group": "solar3_2018-12-17__E1p5",
+      "scene": "normal",
+      "analytically_infeasible": false
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 1.3606189046340425e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 1.7837775009947097e-07,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": [
+        0,
+        1e-07
+      ],
+      "group": "solar3_2018-12-17__E1p5",
+      "scene": "grid_early",
+      "analytically_infeasible": false
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 3.4074255591577673e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 3.364946309635795e-07,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": [
+        0,
+        1e-07
+      ],
+      "group": "solar3_2018-12-17__E1p5",
+      "scene": "grid_late",
+      "analytically_infeasible": false
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 1.1397794386867984e-09,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 9.654229502427335e-07,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": [
+        0,
+        1e-07
+      ],
+      "group": "solar3_2018-12-17__E1p5",
+      "scene": "grid_short",
+      "analytically_infeasible": false
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 1.2643619741676063e-09,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 2.7418161749627387e-06,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": [
+        0,
+        1e-07
+      ],
+      "group": "solar3_2018-12-17__E1p5",
+      "scene": "grid_long",
+      "analytically_infeasible": false
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 2.1613895642876024e-09,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 6.518266962755154e-09,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": [
+        0,
+        1e-07
+      ],
+      "group": "solar3_2018-12-17__E1p5",
+      "scene": "gen_early",
+      "analytically_infeasible": false
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 1.7053575229481616e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 1.425248550106684e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": [
+        0,
+        1e-07
+      ],
+      "group": "solar3_2018-12-17__E1p5",
+      "scene": "gen_late",
+      "analytically_infeasible": false
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 1.5010074184019367e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 2.0645010522531e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": [
+        0,
+        1e-07
+      ],
+      "group": "solar3_2018-12-17__E1p5",
+      "scene": "gen_half",
+      "analytically_infeasible": false
+    }
+  ],
+  "unique_requests": [
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 0.00406174031379208,
+      "source_model_audit_passed": false,
+      "deployment_accepted": true,
+      "max_path_cost_error": 0.0016834786654607245,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-03-17__E0p5",
+      "path": "groups\\solar3_2018-03-17__E0p5\\unique_plans\\09d39a66d7ea0d98c520.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 0.004019318114814255,
+      "source_model_audit_passed": false,
+      "deployment_accepted": true,
+      "max_path_cost_error": 0.00214705489453461,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-03-17__E0p5",
+      "path": "groups\\solar3_2018-03-17__E0p5\\unique_plans\\1860334ac2ab8da5f77e.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 0.005751171176085143,
+      "source_model_audit_passed": false,
+      "deployment_accepted": true,
+      "max_path_cost_error": 4.916895284350159e-09,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-03-17__E0p5",
+      "path": "groups\\solar3_2018-03-17__E0p5\\unique_plans\\31476f7252e37f52423b.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 0.7837671383662389,
+      "source_model_audit_passed": false,
+      "deployment_accepted": true,
+      "max_path_cost_error": 3.39319630990356e-06,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-03-17__E0p5",
+      "path": "groups\\solar3_2018-03-17__E0p5\\unique_plans\\49348e47e54042256ece.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 0.004434557495906642,
+      "source_model_audit_passed": false,
+      "deployment_accepted": true,
+      "max_path_cost_error": 0.002419025042329329,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-03-17__E0p5",
+      "path": "groups\\solar3_2018-03-17__E0p5\\unique_plans\\581d5acafe047ee1fb10.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 9.327906809368534e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 3.4644049729919315e-06,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-03-17__E0p5",
+      "path": "groups\\solar3_2018-03-17__E0p5\\unique_plans\\5ac4bb2b5898cd36b1f6.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 0.005751171176085143,
+      "source_model_audit_passed": false,
+      "deployment_accepted": true,
+      "max_path_cost_error": 4.916895284350159e-09,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-03-17__E0p5",
+      "path": "groups\\solar3_2018-03-17__E0p5\\unique_plans\\5b0a083c499e69c86e68.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 0.0036643666621464194,
+      "source_model_audit_passed": false,
+      "deployment_accepted": true,
+      "max_path_cost_error": 0.00240058800682857,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-03-17__E0p5",
+      "path": "groups\\solar3_2018-03-17__E0p5\\unique_plans\\5dafeaf7a9c488f48b6d.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 0.004330226462607785,
+      "source_model_audit_passed": false,
+      "deployment_accepted": true,
+      "max_path_cost_error": 0.0016966671264151874,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-03-17__E0p5",
+      "path": "groups\\solar3_2018-03-17__E0p5\\unique_plans\\60cf4f1bff0d84bc2e8f.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 0.004330226462607785,
+      "source_model_audit_passed": false,
+      "deployment_accepted": true,
+      "max_path_cost_error": 0.0016966671264151874,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-03-17__E0p5",
+      "path": "groups\\solar3_2018-03-17__E0p5\\unique_plans\\73e1dc2fb3b14f37024b.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 0.005744779284403921,
+      "source_model_audit_passed": false,
+      "deployment_accepted": true,
+      "max_path_cost_error": 7.399031110167273e-09,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-03-17__E0p5",
+      "path": "groups\\solar3_2018-03-17__E0p5\\unique_plans\\77796f6c13c65ae51fdf.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 0.00406174031379208,
+      "source_model_audit_passed": false,
+      "deployment_accepted": true,
+      "max_path_cost_error": 0.0016834786654607245,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-03-17__E0p5",
+      "path": "groups\\solar3_2018-03-17__E0p5\\unique_plans\\7c0463ab52089224867c.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 0.005912155890038134,
+      "source_model_audit_passed": false,
+      "deployment_accepted": true,
+      "max_path_cost_error": 1.820864389157489e-07,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-03-17__E0p5",
+      "path": "groups\\solar3_2018-03-17__E0p5\\unique_plans\\89a715c6630517f9205b.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 8.549935318112947e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 1.3176373598016062e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-03-17__E0p5",
+      "path": "groups\\solar3_2018-03-17__E0p5\\unique_plans\\a4eb1ba2de74f728ef2c.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 0.004255868743056812,
+      "source_model_audit_passed": false,
+      "deployment_accepted": true,
+      "max_path_cost_error": 2.8520428152306136e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-03-17__E0p5",
+      "path": "groups\\solar3_2018-03-17__E0p5\\unique_plans\\aad69943e14acf77ca65.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 0.005744779284403921,
+      "source_model_audit_passed": false,
+      "deployment_accepted": true,
+      "max_path_cost_error": 7.399031110167273e-09,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-03-17__E0p5",
+      "path": "groups\\solar3_2018-03-17__E0p5\\unique_plans\\af103221ee26c88348b4.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 0.00363454357845276,
+      "source_model_audit_passed": false,
+      "deployment_accepted": true,
+      "max_path_cost_error": 0.002300333321481039,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-03-17__E0p5",
+      "path": "groups\\solar3_2018-03-17__E0p5\\unique_plans\\b68accd1e7dc64db76b1.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 0.005912155890038134,
+      "source_model_audit_passed": false,
+      "deployment_accepted": true,
+      "max_path_cost_error": 1.820864389157489e-07,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-03-17__E0p5",
+      "path": "groups\\solar3_2018-03-17__E0p5\\unique_plans\\ba60307cdbdc4706e4f5.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 0.004255868743056812,
+      "source_model_audit_passed": false,
+      "deployment_accepted": true,
+      "max_path_cost_error": 2.8520428152306136e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-03-17__E0p5",
+      "path": "groups\\solar3_2018-03-17__E0p5\\unique_plans\\ce79954ce93804e90d7f.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 0.21451092326456198,
+      "source_model_audit_passed": false,
+      "deployment_accepted": true,
+      "max_path_cost_error": 3.3728860833699233e-07,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-03-17__E0p5",
+      "path": "groups\\solar3_2018-03-17__E0p5\\unique_plans\\cf60fd2633c8f50fa7fb.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 0.00381499217442324,
+      "source_model_audit_passed": false,
+      "deployment_accepted": true,
+      "max_path_cost_error": 0.0016839522927970221,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-03-17__E0p5",
+      "path": "groups\\solar3_2018-03-17__E0p5\\unique_plans\\d748070c7dcac644811b.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 0.00381499217442324,
+      "source_model_audit_passed": false,
+      "deployment_accepted": true,
+      "max_path_cost_error": 0.0016839522927970221,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-03-17__E0p5",
+      "path": "groups\\solar3_2018-03-17__E0p5\\unique_plans\\e6e6551d5d6b54f8f6d6.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 8.549935318112947e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 1.3176373598016062e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-03-17__E0p5",
+      "path": "groups\\solar3_2018-03-17__E0p5\\unique_plans\\ea6614f1b3788f2ddd0c.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 0.08361969831669216,
+      "source_model_audit_passed": false,
+      "deployment_accepted": true,
+      "max_path_cost_error": 1.924231350651192e-06,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-03-17__E0p5",
+      "path": "groups\\solar3_2018-03-17__E0p5\\unique_plans\\fa4ade83c7f305a5b068.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 0.004161747678876872,
+      "source_model_audit_passed": false,
+      "deployment_accepted": true,
+      "max_path_cost_error": 7.566739128259239e-05,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-03-17__E1p5",
+      "path": "groups\\solar3_2018-03-17__E1p5\\unique_plans\\09d39a66d7ea0d98c520.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 0.004392376350436378,
+      "source_model_audit_passed": false,
+      "deployment_accepted": true,
+      "max_path_cost_error": 0.0021438937917140203,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-03-17__E1p5",
+      "path": "groups\\solar3_2018-03-17__E1p5\\unique_plans\\1860334ac2ab8da5f77e.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 0.005860986263488094,
+      "source_model_audit_passed": false,
+      "deployment_accepted": true,
+      "max_path_cost_error": 4.923040433602873e-09,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-03-17__E1p5",
+      "path": "groups\\solar3_2018-03-17__E1p5\\unique_plans\\31476f7252e37f52423b.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 0.00520504202706197,
+      "source_model_audit_passed": false,
+      "deployment_accepted": true,
+      "max_path_cost_error": 0.00040070750105228694,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-03-17__E1p5",
+      "path": "groups\\solar3_2018-03-17__E1p5\\unique_plans\\49348e47e54042256ece.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 0.004412796725485424,
+      "source_model_audit_passed": false,
+      "deployment_accepted": true,
+      "max_path_cost_error": 0.0024132668858496925,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-03-17__E1p5",
+      "path": "groups\\solar3_2018-03-17__E1p5\\unique_plans\\581d5acafe047ee1fb10.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 0.0033941514359924073,
+      "source_model_audit_passed": false,
+      "deployment_accepted": true,
+      "max_path_cost_error": 0.0009045536707913763,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-03-17__E1p5",
+      "path": "groups\\solar3_2018-03-17__E1p5\\unique_plans\\5ac4bb2b5898cd36b1f6.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 0.005860986263488094,
+      "source_model_audit_passed": false,
+      "deployment_accepted": true,
+      "max_path_cost_error": 4.923040433602873e-09,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-03-17__E1p5",
+      "path": "groups\\solar3_2018-03-17__E1p5\\unique_plans\\5b0a083c499e69c86e68.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 0.004093501314829372,
+      "source_model_audit_passed": false,
+      "deployment_accepted": true,
+      "max_path_cost_error": 0.0024043766971791583,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-03-17__E1p5",
+      "path": "groups\\solar3_2018-03-17__E1p5\\unique_plans\\5dafeaf7a9c488f48b6d.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 0.00460916626802973,
+      "source_model_audit_passed": false,
+      "deployment_accepted": true,
+      "max_path_cost_error": 0.0016948392324185103,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-03-17__E1p5",
+      "path": "groups\\solar3_2018-03-17__E1p5\\unique_plans\\60cf4f1bff0d84bc2e8f.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 0.00460916626802973,
+      "source_model_audit_passed": false,
+      "deployment_accepted": true,
+      "max_path_cost_error": 0.0016948392324185103,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-03-17__E1p5",
+      "path": "groups\\solar3_2018-03-17__E1p5\\unique_plans\\73e1dc2fb3b14f37024b.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 0.00585678607392145,
+      "source_model_audit_passed": false,
+      "deployment_accepted": true,
+      "max_path_cost_error": 4.477344085477812e-09,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-03-17__E1p5",
+      "path": "groups\\solar3_2018-03-17__E1p5\\unique_plans\\77796f6c13c65ae51fdf.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 0.004161747678876872,
+      "source_model_audit_passed": false,
+      "deployment_accepted": true,
+      "max_path_cost_error": 7.566739128259239e-05,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-03-17__E1p5",
+      "path": "groups\\solar3_2018-03-17__E1p5\\unique_plans\\7c0463ab52089224867c.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 0.005866737987768616,
+      "source_model_audit_passed": false,
+      "deployment_accepted": true,
+      "max_path_cost_error": 2.562569203560767e-07,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-03-17__E1p5",
+      "path": "groups\\solar3_2018-03-17__E1p5\\unique_plans\\89a715c6630517f9205b.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 0.005758450580477967,
+      "source_model_audit_passed": false,
+      "deployment_accepted": true,
+      "max_path_cost_error": 5.262229786818522e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-03-17__E1p5",
+      "path": "groups\\solar3_2018-03-17__E1p5\\unique_plans\\a4eb1ba2de74f728ef2c.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 0.004318802767689902,
+      "source_model_audit_passed": false,
+      "deployment_accepted": true,
+      "max_path_cost_error": 2.820333266525166e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-03-17__E1p5",
+      "path": "groups\\solar3_2018-03-17__E1p5\\unique_plans\\aad69943e14acf77ca65.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 0.00585678607392145,
+      "source_model_audit_passed": false,
+      "deployment_accepted": true,
+      "max_path_cost_error": 4.477344085477812e-09,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-03-17__E1p5",
+      "path": "groups\\solar3_2018-03-17__E1p5\\unique_plans\\af103221ee26c88348b4.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 0.0038228387008269146,
+      "source_model_audit_passed": false,
+      "deployment_accepted": true,
+      "max_path_cost_error": 0.0023163653780193354,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-03-17__E1p5",
+      "path": "groups\\solar3_2018-03-17__E1p5\\unique_plans\\b68accd1e7dc64db76b1.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 0.005866737987768616,
+      "source_model_audit_passed": false,
+      "deployment_accepted": true,
+      "max_path_cost_error": 2.562569203560767e-07,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-03-17__E1p5",
+      "path": "groups\\solar3_2018-03-17__E1p5\\unique_plans\\ba60307cdbdc4706e4f5.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 0.004318802767689902,
+      "source_model_audit_passed": false,
+      "deployment_accepted": true,
+      "max_path_cost_error": 2.820333266525166e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-03-17__E1p5",
+      "path": "groups\\solar3_2018-03-17__E1p5\\unique_plans\\ce79954ce93804e90d7f.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 0.004284429209102299,
+      "source_model_audit_passed": false,
+      "deployment_accepted": true,
+      "max_path_cost_error": 0.0008276962694765435,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-03-17__E1p5",
+      "path": "groups\\solar3_2018-03-17__E1p5\\unique_plans\\cf60fd2633c8f50fa7fb.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 0.004023294001873994,
+      "source_model_audit_passed": false,
+      "deployment_accepted": true,
+      "max_path_cost_error": 0.0016833282210875022,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-03-17__E1p5",
+      "path": "groups\\solar3_2018-03-17__E1p5\\unique_plans\\d748070c7dcac644811b.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 0.004023294001873994,
+      "source_model_audit_passed": false,
+      "deployment_accepted": true,
+      "max_path_cost_error": 0.0016833282210875022,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-03-17__E1p5",
+      "path": "groups\\solar3_2018-03-17__E1p5\\unique_plans\\e6e6551d5d6b54f8f6d6.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 0.005758450580477967,
+      "source_model_audit_passed": false,
+      "deployment_accepted": true,
+      "max_path_cost_error": 5.262229786818522e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-03-17__E1p5",
+      "path": "groups\\solar3_2018-03-17__E1p5\\unique_plans\\ea6614f1b3788f2ddd0c.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 0.005142658538892741,
+      "source_model_audit_passed": false,
+      "deployment_accepted": true,
+      "max_path_cost_error": 0.0005267371308969915,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-03-17__E1p5",
+      "path": "groups\\solar3_2018-03-17__E1p5\\unique_plans\\fa4ade83c7f305a5b068.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 8.524490056556927e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 0.0013148095010584084,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-06-17__E0p5",
+      "path": "groups\\solar3_2018-06-17__E0p5\\unique_plans\\09d39a66d7ea0d98c520.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 1.2607077836751307e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 0.001078319304188265,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-06-17__E0p5",
+      "path": "groups\\solar3_2018-06-17__E0p5\\unique_plans\\1860334ac2ab8da5f77e.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 7.824017792695294e-11,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 7.381183566261513e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-06-17__E0p5",
+      "path": "groups\\solar3_2018-06-17__E0p5\\unique_plans\\31476f7252e37f52423b.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 5.831550138727197e-11,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 9.36358614921458e-06,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-06-17__E0p5",
+      "path": "groups\\solar3_2018-06-17__E0p5\\unique_plans\\49348e47e54042256ece.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 1.0288014999309636e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 0.001738677672953624,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-06-17__E0p5",
+      "path": "groups\\solar3_2018-06-17__E0p5\\unique_plans\\581d5acafe047ee1fb10.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 1.3774137663335905e-09,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 7.3633075271817955e-06,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-06-17__E0p5",
+      "path": "groups\\solar3_2018-06-17__E0p5\\unique_plans\\5ac4bb2b5898cd36b1f6.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 7.824017792695294e-11,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 7.381183566261513e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-06-17__E0p5",
+      "path": "groups\\solar3_2018-06-17__E0p5\\unique_plans\\5b0a083c499e69c86e68.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 7.799873855995436e-11,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 0.0017259995160984769,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-06-17__E0p5",
+      "path": "groups\\solar3_2018-06-17__E0p5\\unique_plans\\5dafeaf7a9c488f48b6d.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 7.945641380242518e-11,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 0.0013248470474225412,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-06-17__E0p5",
+      "path": "groups\\solar3_2018-06-17__E0p5\\unique_plans\\60cf4f1bff0d84bc2e8f.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 7.945641380242518e-11,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 0.0013248470474225412,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-06-17__E0p5",
+      "path": "groups\\solar3_2018-06-17__E0p5\\unique_plans\\73e1dc2fb3b14f37024b.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 8.473666077623773e-11,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 7.089729775577854e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-06-17__E0p5",
+      "path": "groups\\solar3_2018-06-17__E0p5\\unique_plans\\77796f6c13c65ae51fdf.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 8.524490056556927e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 0.0013148095010584084,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-06-17__E0p5",
+      "path": "groups\\solar3_2018-06-17__E0p5\\unique_plans\\7c0463ab52089224867c.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 7.12334905457793e-11,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 3.993723681633365e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-06-17__E0p5",
+      "path": "groups\\solar3_2018-06-17__E0p5\\unique_plans\\89a715c6630517f9205b.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 1.2655208912054627e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 2.5785523794882515e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-06-17__E0p5",
+      "path": "groups\\solar3_2018-06-17__E0p5\\unique_plans\\a4eb1ba2de74f728ef2c.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 2.2882635642953097e-12,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 7.366427800707398e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-06-17__E0p5",
+      "path": "groups\\solar3_2018-06-17__E0p5\\unique_plans\\aad69943e14acf77ca65.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 8.473666077623773e-11,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 7.089729775577854e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-06-17__E0p5",
+      "path": "groups\\solar3_2018-06-17__E0p5\\unique_plans\\af103221ee26c88348b4.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 8.496204897934755e-11,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 0.0014462399997747463,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-06-17__E0p5",
+      "path": "groups\\solar3_2018-06-17__E0p5\\unique_plans\\b68accd1e7dc64db76b1.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 7.12334905457793e-11,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 3.993723681633365e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-06-17__E0p5",
+      "path": "groups\\solar3_2018-06-17__E0p5\\unique_plans\\ba60307cdbdc4706e4f5.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 2.2882635642953097e-12,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 7.366427800707398e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-06-17__E0p5",
+      "path": "groups\\solar3_2018-06-17__E0p5\\unique_plans\\ce79954ce93804e90d7f.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 1.2697315957058782e-09,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 4.807057995863192e-05,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-06-17__E0p5",
+      "path": "groups\\solar3_2018-06-17__E0p5\\unique_plans\\cf60fd2633c8f50fa7fb.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 8.157231131920037e-11,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 0.0013139699910050906,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-06-17__E0p5",
+      "path": "groups\\solar3_2018-06-17__E0p5\\unique_plans\\d748070c7dcac644811b.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 8.157231131920037e-11,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 0.0013139699910050906,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-06-17__E0p5",
+      "path": "groups\\solar3_2018-06-17__E0p5\\unique_plans\\e6e6551d5d6b54f8f6d6.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 1.2655208912054627e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 2.5785523794882515e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-06-17__E0p5",
+      "path": "groups\\solar3_2018-06-17__E0p5\\unique_plans\\ea6614f1b3788f2ddd0c.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 1.0765153507390585e-09,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 4.3510745944496156e-05,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-06-17__E0p5",
+      "path": "groups\\solar3_2018-06-17__E0p5\\unique_plans\\fa4ade83c7f305a5b068.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 1.2040680602630298e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 4.530902235002902e-05,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-06-17__E1p5",
+      "path": "groups\\solar3_2018-06-17__E1p5\\unique_plans\\09d39a66d7ea0d98c520.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 1.1473351031382798e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 0.001194788161407524,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-06-17__E1p5",
+      "path": "groups\\solar3_2018-06-17__E1p5\\unique_plans\\1860334ac2ab8da5f77e.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 1.4302898175186894e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 1.5258698007388474e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-06-17__E1p5",
+      "path": "groups\\solar3_2018-06-17__E1p5\\unique_plans\\31476f7252e37f52423b.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 1.0632896077371774e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 3.354862940396898e-05,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-06-17__E1p5",
+      "path": "groups\\solar3_2018-06-17__E1p5\\unique_plans\\49348e47e54042256ece.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 1.5124447570235634e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 0.0017518562626699877,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-06-17__E1p5",
+      "path": "groups\\solar3_2018-06-17__E1p5\\unique_plans\\581d5acafe047ee1fb10.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 7.659619514176208e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 0.00113161218330816,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-06-17__E1p5",
+      "path": "groups\\solar3_2018-06-17__E1p5\\unique_plans\\5ac4bb2b5898cd36b1f6.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 1.4302898175186894e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 1.5258698007388474e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-06-17__E1p5",
+      "path": "groups\\solar3_2018-06-17__E1p5\\unique_plans\\5b0a083c499e69c86e68.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 1.7286781934296863e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 0.0017343411883549633,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-06-17__E1p5",
+      "path": "groups\\solar3_2018-06-17__E1p5\\unique_plans\\5dafeaf7a9c488f48b6d.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 2.1429343897787743e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 2.583190378331371e-05,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-06-17__E1p5",
+      "path": "groups\\solar3_2018-06-17__E1p5\\unique_plans\\60cf4f1bff0d84bc2e8f.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 2.1429343897787743e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 2.583190378331371e-05,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-06-17__E1p5",
+      "path": "groups\\solar3_2018-06-17__E1p5\\unique_plans\\73e1dc2fb3b14f37024b.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 1.3891201941984219e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 1.774026246362156e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-06-17__E1p5",
+      "path": "groups\\solar3_2018-06-17__E1p5\\unique_plans\\77796f6c13c65ae51fdf.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 1.2040680602630298e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 4.530902235002902e-05,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-06-17__E1p5",
+      "path": "groups\\solar3_2018-06-17__E1p5\\unique_plans\\7c0463ab52089224867c.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 8.173221698242672e-11,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 4.934759790847078e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-06-17__E1p5",
+      "path": "groups\\solar3_2018-06-17__E1p5\\unique_plans\\89a715c6630517f9205b.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 1.7151683677388112e-09,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 1.1285042747070346e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-06-17__E1p5",
+      "path": "groups\\solar3_2018-06-17__E1p5\\unique_plans\\a4eb1ba2de74f728ef2c.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 3.656674597667109e-09,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 1.955658161452101e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-06-17__E1p5",
+      "path": "groups\\solar3_2018-06-17__E1p5\\unique_plans\\aad69943e14acf77ca65.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 1.3891201941984219e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 1.774026246362156e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-06-17__E1p5",
+      "path": "groups\\solar3_2018-06-17__E1p5\\unique_plans\\af103221ee26c88348b4.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 1.881320266673009e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 0.0015009061151533018,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-06-17__E1p5",
+      "path": "groups\\solar3_2018-06-17__E1p5\\unique_plans\\b68accd1e7dc64db76b1.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 8.173221698242672e-11,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 4.934759790847078e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-06-17__E1p5",
+      "path": "groups\\solar3_2018-06-17__E1p5\\unique_plans\\ba60307cdbdc4706e4f5.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 3.656674597667109e-09,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 1.955658161452101e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-06-17__E1p5",
+      "path": "groups\\solar3_2018-06-17__E1p5\\unique_plans\\ce79954ce93804e90d7f.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 5.342647830049077e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 0.0007973754229413911,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-06-17__E1p5",
+      "path": "groups\\solar3_2018-06-17__E1p5\\unique_plans\\cf60fd2633c8f50fa7fb.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 4.682845511914165e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 8.61194057416886e-05,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-06-17__E1p5",
+      "path": "groups\\solar3_2018-06-17__E1p5\\unique_plans\\d748070c7dcac644811b.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 4.682845511914165e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 8.61194057416886e-05,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-06-17__E1p5",
+      "path": "groups\\solar3_2018-06-17__E1p5\\unique_plans\\e6e6551d5d6b54f8f6d6.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 1.7151683677388112e-09,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 1.1285042747070346e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-06-17__E1p5",
+      "path": "groups\\solar3_2018-06-17__E1p5\\unique_plans\\ea6614f1b3788f2ddd0c.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 1.7237568780111197e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 5.605280010587465e-05,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-06-17__E1p5",
+      "path": "groups\\solar3_2018-06-17__E1p5\\unique_plans\\fa4ade83c7f305a5b068.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 2.575979780774628e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 0.0011834710209824757,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-09-17__E0p5",
+      "path": "groups\\solar3_2018-09-17__E0p5\\unique_plans\\09d39a66d7ea0d98c520.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 1.105731984923572e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 0.0008571421482382725,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-09-17__E0p5",
+      "path": "groups\\solar3_2018-09-17__E0p5\\unique_plans\\1860334ac2ab8da5f77e.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 2.3710369209456114e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 2.2085709946124185e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-09-17__E0p5",
+      "path": "groups\\solar3_2018-09-17__E0p5\\unique_plans\\31476f7252e37f52423b.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 1.3324996282152585e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 0.0005093106248745578,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-09-17__E0p5",
+      "path": "groups\\solar3_2018-09-17__E0p5\\unique_plans\\49348e47e54042256ece.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 5.417487416786368e-11,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 0.0015703750882557928,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-09-17__E0p5",
+      "path": "groups\\solar3_2018-09-17__E0p5\\unique_plans\\581d5acafe047ee1fb10.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 2.448298634434149e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 0.00011325450041826403,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-09-17__E0p5",
+      "path": "groups\\solar3_2018-09-17__E0p5\\unique_plans\\5ac4bb2b5898cd36b1f6.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 2.3710369209456114e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 2.2085709946124185e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-09-17__E0p5",
+      "path": "groups\\solar3_2018-09-17__E0p5\\unique_plans\\5b0a083c499e69c86e68.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 6.42213023364734e-11,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 0.0015627057273105529,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-09-17__E0p5",
+      "path": "groups\\solar3_2018-09-17__E0p5\\unique_plans\\5dafeaf7a9c488f48b6d.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 7.584011500402776e-11,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 0.0011858177995855295,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-09-17__E0p5",
+      "path": "groups\\solar3_2018-09-17__E0p5\\unique_plans\\60cf4f1bff0d84bc2e8f.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 7.584011500402776e-11,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 0.0011858177995855295,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-09-17__E0p5",
+      "path": "groups\\solar3_2018-09-17__E0p5\\unique_plans\\73e1dc2fb3b14f37024b.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 2.284536476009416e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 2.1040484689677295e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-09-17__E0p5",
+      "path": "groups\\solar3_2018-09-17__E0p5\\unique_plans\\77796f6c13c65ae51fdf.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 2.575979780774628e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 0.0011834710209824757,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-09-17__E0p5",
+      "path": "groups\\solar3_2018-09-17__E0p5\\unique_plans\\7c0463ab52089224867c.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 1.369342495566198e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 8.985651061621642e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-09-17__E0p5",
+      "path": "groups\\solar3_2018-09-17__E0p5\\unique_plans\\89a715c6630517f9205b.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 7.373951812659693e-11,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 3.476507237253388e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-09-17__E0p5",
+      "path": "groups\\solar3_2018-09-17__E0p5\\unique_plans\\a4eb1ba2de74f728ef2c.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 3.31116053602391e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 2.1722668933007058e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-09-17__E0p5",
+      "path": "groups\\solar3_2018-09-17__E0p5\\unique_plans\\aad69943e14acf77ca65.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 2.284536476009416e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 2.1040484689677295e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-09-17__E0p5",
+      "path": "groups\\solar3_2018-09-17__E0p5\\unique_plans\\af103221ee26c88348b4.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 1.3047565377297468e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 0.0012953255378788295,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-09-17__E0p5",
+      "path": "groups\\solar3_2018-09-17__E0p5\\unique_plans\\b68accd1e7dc64db76b1.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 1.369342495566198e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 8.985651061621642e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-09-17__E0p5",
+      "path": "groups\\solar3_2018-09-17__E0p5\\unique_plans\\ba60307cdbdc4706e4f5.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 3.31116053602391e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 2.1722668933007058e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-09-17__E0p5",
+      "path": "groups\\solar3_2018-09-17__E0p5\\unique_plans\\ce79954ce93804e90d7f.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 7.820974059474232e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 0.00028133054846985714,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-09-17__E0p5",
+      "path": "groups\\solar3_2018-09-17__E0p5\\unique_plans\\cf60fd2633c8f50fa7fb.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 1.0832093316932856e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 0.001178209297098562,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-09-17__E0p5",
+      "path": "groups\\solar3_2018-09-17__E0p5\\unique_plans\\d748070c7dcac644811b.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 1.0832093316932856e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 0.001178209297098562,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-09-17__E0p5",
+      "path": "groups\\solar3_2018-09-17__E0p5\\unique_plans\\e6e6551d5d6b54f8f6d6.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 7.373951812659693e-11,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 3.476507237253388e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-09-17__E0p5",
+      "path": "groups\\solar3_2018-09-17__E0p5\\unique_plans\\ea6614f1b3788f2ddd0c.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 2.576627067011831e-09,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 3.998803193400764e-05,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-09-17__E0p5",
+      "path": "groups\\solar3_2018-09-17__E0p5\\unique_plans\\fa4ade83c7f305a5b068.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 1.2645972458221952e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 0.0015224560556041065,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-09-17__E1p5",
+      "path": "groups\\solar3_2018-09-17__E1p5\\unique_plans\\09d39a66d7ea0d98c520.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 1.485626411118688e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 0.0010128318291650988,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-09-17__E1p5",
+      "path": "groups\\solar3_2018-09-17__E1p5\\unique_plans\\1860334ac2ab8da5f77e.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 7.070936344040143e-11,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 2.7327526437913446e-09,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-09-17__E1p5",
+      "path": "groups\\solar3_2018-09-17__E1p5\\unique_plans\\31476f7252e37f52423b.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 1.9951468899948705e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 8.93985573450477e-05,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-09-17__E1p5",
+      "path": "groups\\solar3_2018-09-17__E1p5\\unique_plans\\49348e47e54042256ece.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 1.059412772487717e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 0.0016102133079599556,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-09-17__E1p5",
+      "path": "groups\\solar3_2018-09-17__E1p5\\unique_plans\\581d5acafe047ee1fb10.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 5.081050029505374e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 0.0015537577257624846,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-09-17__E1p5",
+      "path": "groups\\solar3_2018-09-17__E1p5\\unique_plans\\5ac4bb2b5898cd36b1f6.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 7.070936344040143e-11,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 2.7327526437913446e-09,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-09-17__E1p5",
+      "path": "groups\\solar3_2018-09-17__E1p5\\unique_plans\\5b0a083c499e69c86e68.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 1.849520088896729e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 0.0015945282570498155,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-09-17__E1p5",
+      "path": "groups\\solar3_2018-09-17__E1p5\\unique_plans\\5dafeaf7a9c488f48b6d.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 1.8625461112656283e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 0.0012005813632607301,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-09-17__E1p5",
+      "path": "groups\\solar3_2018-09-17__E1p5\\unique_plans\\60cf4f1bff0d84bc2e8f.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 1.8625461112656283e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 0.0012005813632607301,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-09-17__E1p5",
+      "path": "groups\\solar3_2018-09-17__E1p5\\unique_plans\\73e1dc2fb3b14f37024b.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 6.855322738511319e-11,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 4.887123030118578e-09,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-09-17__E1p5",
+      "path": "groups\\solar3_2018-09-17__E1p5\\unique_plans\\77796f6c13c65ae51fdf.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 1.2645972458221952e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 0.0015224560556041065,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-09-17__E1p5",
+      "path": "groups\\solar3_2018-09-17__E1p5\\unique_plans\\7c0463ab52089224867c.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 2.0108501271713909e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 1.3324286204092154e-07,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-09-17__E1p5",
+      "path": "groups\\solar3_2018-09-17__E1p5\\unique_plans\\89a715c6630517f9205b.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 5.819966407134662e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 1.694635907681345e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-09-17__E1p5",
+      "path": "groups\\solar3_2018-09-17__E1p5\\unique_plans\\a4eb1ba2de74f728ef2c.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 3.938121241435499e-09,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 2.628187795958666e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-09-17__E1p5",
+      "path": "groups\\solar3_2018-09-17__E1p5\\unique_plans\\aad69943e14acf77ca65.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 6.855322738511319e-11,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 4.887123030118578e-09,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-09-17__E1p5",
+      "path": "groups\\solar3_2018-09-17__E1p5\\unique_plans\\af103221ee26c88348b4.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 1.211022879741598e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 0.0013415608452300087,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-09-17__E1p5",
+      "path": "groups\\solar3_2018-09-17__E1p5\\unique_plans\\b68accd1e7dc64db76b1.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 2.0108501271713909e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 1.3324286204092154e-07,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-09-17__E1p5",
+      "path": "groups\\solar3_2018-09-17__E1p5\\unique_plans\\ba60307cdbdc4706e4f5.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 3.938121241435499e-09,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 2.628187795958666e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-09-17__E1p5",
+      "path": "groups\\solar3_2018-09-17__E1p5\\unique_plans\\ce79954ce93804e90d7f.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 7.355136768735782e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 0.001048947863400203,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-09-17__E1p5",
+      "path": "groups\\solar3_2018-09-17__E1p5\\unique_plans\\cf60fd2633c8f50fa7fb.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 1.355913163865463e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 0.00118745855790385,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-09-17__E1p5",
+      "path": "groups\\solar3_2018-09-17__E1p5\\unique_plans\\d748070c7dcac644811b.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 1.355913163865463e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 0.00118745855790385,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-09-17__E1p5",
+      "path": "groups\\solar3_2018-09-17__E1p5\\unique_plans\\e6e6551d5d6b54f8f6d6.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 5.819966407134662e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 1.694635907681345e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-09-17__E1p5",
+      "path": "groups\\solar3_2018-09-17__E1p5\\unique_plans\\ea6614f1b3788f2ddd0c.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 2.4489617834176115e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 9.877563779769601e-05,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-09-17__E1p5",
+      "path": "groups\\solar3_2018-09-17__E1p5\\unique_plans\\fa4ade83c7f305a5b068.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 3.058802216168869e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 0.0011917236320564664,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-12-17__E0p5",
+      "path": "groups\\solar3_2018-12-17__E0p5\\unique_plans\\09d39a66d7ea0d98c520.json"
+    },
+    {
+      "accepted": false,
+      "failure_checks": [
+        "analytic_zero_contract_infeasible"
+      ],
+      "source_qualified": false,
+      "source_raw_statuses": [],
+      "source_cone_gap_pu2": null,
+      "source_model_audit_passed": null,
+      "deployment_accepted": false,
+      "max_path_cost_error": null,
+      "raw_eens": null,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-12-17__E0p5",
+      "path": "groups\\solar3_2018-12-17__E0p5\\unique_plans\\1860334ac2ab8da5f77e.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 1.630214310440782e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 1.3239648709251546e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-12-17__E0p5",
+      "path": "groups\\solar3_2018-12-17__E0p5\\unique_plans\\31476f7252e37f52423b.json"
+    },
+    {
+      "accepted": false,
+      "failure_checks": [
+        "analytic_zero_contract_infeasible"
+      ],
+      "source_qualified": false,
+      "source_raw_statuses": [],
+      "source_cone_gap_pu2": null,
+      "source_model_audit_passed": null,
+      "deployment_accepted": false,
+      "max_path_cost_error": null,
+      "raw_eens": null,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-12-17__E0p5",
+      "path": "groups\\solar3_2018-12-17__E0p5\\unique_plans\\49348e47e54042256ece.json"
+    },
+    {
+      "accepted": false,
+      "failure_checks": [
+        "analytic_zero_contract_infeasible"
+      ],
+      "source_qualified": false,
+      "source_raw_statuses": [],
+      "source_cone_gap_pu2": null,
+      "source_model_audit_passed": null,
+      "deployment_accepted": false,
+      "max_path_cost_error": null,
+      "raw_eens": null,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-12-17__E0p5",
+      "path": "groups\\solar3_2018-12-17__E0p5\\unique_plans\\581d5acafe047ee1fb10.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 3.6954265419319873e-09,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 2.1698705610828784e-05,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-12-17__E0p5",
+      "path": "groups\\solar3_2018-12-17__E0p5\\unique_plans\\5ac4bb2b5898cd36b1f6.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 1.630214310440782e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 1.3239648709251546e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-12-17__E0p5",
+      "path": "groups\\solar3_2018-12-17__E0p5\\unique_plans\\5b0a083c499e69c86e68.json"
+    },
+    {
+      "accepted": false,
+      "failure_checks": [
+        "analytic_zero_contract_infeasible"
+      ],
+      "source_qualified": false,
+      "source_raw_statuses": [],
+      "source_cone_gap_pu2": null,
+      "source_model_audit_passed": null,
+      "deployment_accepted": false,
+      "max_path_cost_error": null,
+      "raw_eens": null,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-12-17__E0p5",
+      "path": "groups\\solar3_2018-12-17__E0p5\\unique_plans\\5dafeaf7a9c488f48b6d.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 8.413416079273983e-11,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 0.001193712868973745,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-12-17__E0p5",
+      "path": "groups\\solar3_2018-12-17__E0p5\\unique_plans\\60cf4f1bff0d84bc2e8f.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 8.413416079273983e-11,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 0.001193712868973745,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-12-17__E0p5",
+      "path": "groups\\solar3_2018-12-17__E0p5\\unique_plans\\73e1dc2fb3b14f37024b.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 1.6079924902451942e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 1.4606102191460606e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-12-17__E0p5",
+      "path": "groups\\solar3_2018-12-17__E0p5\\unique_plans\\77796f6c13c65ae51fdf.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 3.058802216168869e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 0.0011917236320564664,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-12-17__E0p5",
+      "path": "groups\\solar3_2018-12-17__E0p5\\unique_plans\\7c0463ab52089224867c.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 8.87523307360259e-11,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 5.437762409329745e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-12-17__E0p5",
+      "path": "groups\\solar3_2018-12-17__E0p5\\unique_plans\\89a715c6630517f9205b.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 1.5261979250920724e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 2.8149171435245777e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-12-17__E0p5",
+      "path": "groups\\solar3_2018-12-17__E0p5\\unique_plans\\a4eb1ba2de74f728ef2c.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 1.6070169134210083e-09,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 1.29906280601591e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-12-17__E0p5",
+      "path": "groups\\solar3_2018-12-17__E0p5\\unique_plans\\aad69943e14acf77ca65.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 1.6079924902451942e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 1.4606102191460606e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-12-17__E0p5",
+      "path": "groups\\solar3_2018-12-17__E0p5\\unique_plans\\af103221ee26c88348b4.json"
+    },
+    {
+      "accepted": false,
+      "failure_checks": [
+        "analytic_zero_contract_infeasible"
+      ],
+      "source_qualified": false,
+      "source_raw_statuses": [],
+      "source_cone_gap_pu2": null,
+      "source_model_audit_passed": null,
+      "deployment_accepted": false,
+      "max_path_cost_error": null,
+      "raw_eens": null,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-12-17__E0p5",
+      "path": "groups\\solar3_2018-12-17__E0p5\\unique_plans\\b68accd1e7dc64db76b1.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 8.87523307360259e-11,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 5.437762409329745e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-12-17__E0p5",
+      "path": "groups\\solar3_2018-12-17__E0p5\\unique_plans\\ba60307cdbdc4706e4f5.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 1.6070169134210083e-09,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 1.29906280601591e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-12-17__E0p5",
+      "path": "groups\\solar3_2018-12-17__E0p5\\unique_plans\\ce79954ce93804e90d7f.json"
+    },
+    {
+      "accepted": false,
+      "failure_checks": [
+        "source_numerical_filter"
+      ],
+      "source_qualified": false,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 7.800841445243858e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": false,
+      "max_path_cost_error": null,
+      "raw_eens": null,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-12-17__E0p5",
+      "path": "groups\\solar3_2018-12-17__E0p5\\unique_plans\\cf60fd2633c8f50fa7fb.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 5.969474283781069e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 0.0011884764551454595,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-12-17__E0p5",
+      "path": "groups\\solar3_2018-12-17__E0p5\\unique_plans\\d748070c7dcac644811b.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 5.969474283781069e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 0.0011884764551454595,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-12-17__E0p5",
+      "path": "groups\\solar3_2018-12-17__E0p5\\unique_plans\\e6e6551d5d6b54f8f6d6.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 1.5261979250920724e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 2.8149171435245777e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-12-17__E0p5",
+      "path": "groups\\solar3_2018-12-17__E0p5\\unique_plans\\ea6614f1b3788f2ddd0c.json"
+    },
+    {
+      "accepted": false,
+      "failure_checks": [
+        "analytic_zero_contract_infeasible"
+      ],
+      "source_qualified": false,
+      "source_raw_statuses": [],
+      "source_cone_gap_pu2": null,
+      "source_model_audit_passed": null,
+      "deployment_accepted": false,
+      "max_path_cost_error": null,
+      "raw_eens": null,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-12-17__E0p5",
+      "path": "groups\\solar3_2018-12-17__E0p5\\unique_plans\\fa4ade83c7f305a5b068.json"
+    },
+    {
+      "accepted": false,
+      "failure_checks": [
+        "source_numerical_filter"
+      ],
+      "source_qualified": false,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 7.612564269275993e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": false,
+      "max_path_cost_error": null,
+      "raw_eens": null,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-12-17__E1p5",
+      "path": "groups\\solar3_2018-12-17__E1p5\\unique_plans\\09d39a66d7ea0d98c520.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 1.5374729983065605e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 0.001047261243481076,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-12-17__E1p5",
+      "path": "groups\\solar3_2018-12-17__E1p5\\unique_plans\\1860334ac2ab8da5f77e.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 1.4053465612366353e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 2.1409601424801988e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-12-17__E1p5",
+      "path": "groups\\solar3_2018-12-17__E1p5\\unique_plans\\31476f7252e37f52423b.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 2.271475156730672e-09,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 0.00016378297876987492,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-12-17__E1p5",
+      "path": "groups\\solar3_2018-12-17__E1p5\\unique_plans\\49348e47e54042256ece.json"
+    },
+    {
+      "accepted": false,
+      "failure_checks": [
+        "source_numerical_filter"
+      ],
+      "source_qualified": false,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 7.080406150065024e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": false,
+      "max_path_cost_error": null,
+      "raw_eens": null,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-12-17__E1p5",
+      "path": "groups\\solar3_2018-12-17__E1p5\\unique_plans\\581d5acafe047ee1fb10.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 1.920025906277864e-09,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 0.0013718554017142616,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-12-17__E1p5",
+      "path": "groups\\solar3_2018-12-17__E1p5\\unique_plans\\5ac4bb2b5898cd36b1f6.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 1.4053465612366353e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 2.1409601424801988e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-12-17__E1p5",
+      "path": "groups\\solar3_2018-12-17__E1p5\\unique_plans\\5b0a083c499e69c86e68.json"
+    },
+    {
+      "accepted": false,
+      "failure_checks": [
+        "source_numerical_filter"
+      ],
+      "source_qualified": false,
+      "source_raw_statuses": [
+        "optimal_inaccurate",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 5.62612713428307e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": false,
+      "max_path_cost_error": null,
+      "raw_eens": null,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-12-17__E1p5",
+      "path": "groups\\solar3_2018-12-17__E1p5\\unique_plans\\5dafeaf7a9c488f48b6d.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 2.7114284791169283e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 0.0012110400748424103,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-12-17__E1p5",
+      "path": "groups\\solar3_2018-12-17__E1p5\\unique_plans\\60cf4f1bff0d84bc2e8f.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 2.7114284791169283e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 0.0012110400748424103,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-12-17__E1p5",
+      "path": "groups\\solar3_2018-12-17__E1p5\\unique_plans\\73e1dc2fb3b14f37024b.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 1.5010074184019367e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 2.0645010522531e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-12-17__E1p5",
+      "path": "groups\\solar3_2018-12-17__E1p5\\unique_plans\\77796f6c13c65ae51fdf.json"
+    },
+    {
+      "accepted": false,
+      "failure_checks": [
+        "source_numerical_filter"
+      ],
+      "source_qualified": false,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 7.612564269275993e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": false,
+      "max_path_cost_error": null,
+      "raw_eens": null,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-12-17__E1p5",
+      "path": "groups\\solar3_2018-12-17__E1p5\\unique_plans\\7c0463ab52089224867c.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 1.1397794386867984e-09,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 9.654229502427335e-07,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-12-17__E1p5",
+      "path": "groups\\solar3_2018-12-17__E1p5\\unique_plans\\89a715c6630517f9205b.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 1.7053575229481616e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 1.425248550106684e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-12-17__E1p5",
+      "path": "groups\\solar3_2018-12-17__E1p5\\unique_plans\\a4eb1ba2de74f728ef2c.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 1.5481025398243753e-09,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 2.1465233429245075e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-12-17__E1p5",
+      "path": "groups\\solar3_2018-12-17__E1p5\\unique_plans\\aad69943e14acf77ca65.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 1.5010074184019367e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 2.0645010522531e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-12-17__E1p5",
+      "path": "groups\\solar3_2018-12-17__E1p5\\unique_plans\\af103221ee26c88348b4.json"
+    },
+    {
+      "accepted": false,
+      "failure_checks": [
+        "source_numerical_filter"
+      ],
+      "source_qualified": false,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 9.007738517217111e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": false,
+      "max_path_cost_error": null,
+      "raw_eens": null,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-12-17__E1p5",
+      "path": "groups\\solar3_2018-12-17__E1p5\\unique_plans\\b68accd1e7dc64db76b1.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 1.1397794386867984e-09,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 9.654229502427335e-07,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-12-17__E1p5",
+      "path": "groups\\solar3_2018-12-17__E1p5\\unique_plans\\ba60307cdbdc4706e4f5.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 1.5481025398243753e-09,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 2.1465233429245075e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-12-17__E1p5",
+      "path": "groups\\solar3_2018-12-17__E1p5\\unique_plans\\ce79954ce93804e90d7f.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 1.4191169272689819e-09,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 0.0010490561463840913,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-12-17__E1p5",
+      "path": "groups\\solar3_2018-12-17__E1p5\\unique_plans\\cf60fd2633c8f50fa7fb.json"
+    },
+    {
+      "accepted": false,
+      "failure_checks": [
+        "source_numerical_filter"
+      ],
+      "source_qualified": false,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 4.744718626618818e-09,
+      "source_model_audit_passed": true,
+      "deployment_accepted": false,
+      "max_path_cost_error": null,
+      "raw_eens": null,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-12-17__E1p5",
+      "path": "groups\\solar3_2018-12-17__E1p5\\unique_plans\\d748070c7dcac644811b.json"
+    },
+    {
+      "accepted": false,
+      "failure_checks": [
+        "source_numerical_filter"
+      ],
+      "source_qualified": false,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal_inaccurate"
+      ],
+      "source_cone_gap_pu2": 4.744718626618818e-09,
+      "source_model_audit_passed": true,
+      "deployment_accepted": false,
+      "max_path_cost_error": null,
+      "raw_eens": null,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-12-17__E1p5",
+      "path": "groups\\solar3_2018-12-17__E1p5\\unique_plans\\e6e6551d5d6b54f8f6d6.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 1.7053575229481616e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 1.425248550106684e-08,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-12-17__E1p5",
+      "path": "groups\\solar3_2018-12-17__E1p5\\unique_plans\\ea6614f1b3788f2ddd0c.json"
+    },
+    {
+      "accepted": true,
+      "failure_checks": [],
+      "source_qualified": true,
+      "source_raw_statuses": [
+        "optimal",
+        "optimal"
+      ],
+      "source_cone_gap_pu2": 5.186719644273766e-10,
+      "source_model_audit_passed": true,
+      "deployment_accepted": true,
+      "max_path_cost_error": 0.00011918398980443588,
+      "raw_eens": 0.0,
+      "numerical_eens_interval": null,
+      "group": "solar3_2018-12-17__E1p5",
+      "path": "groups\\solar3_2018-12-17__E1p5\\unique_plans\\fa4ade83c7f305a5b068.json"
+    }
+  ],
+  "failed_certificate_checks": {
+    "source_numerical_filter": 1
+  },
+  "failed_unique_plan_checks": {
+    "analytic_zero_contract_infeasible": 6,
+    "source_numerical_filter": 8
+  },
+  "logical_failure_reasons": {
+    "analytic_zero_contract_infeasible": 30,
+    "source_numerical_filter": 8
+  }
+}

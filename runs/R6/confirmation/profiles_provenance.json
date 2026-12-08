@@ -1,0 +1,16 @@
+{
+  "source": "external_source/hourly_aligned.csv",
+  "source_sha256": "b5c5aacc4175e5ba0013c949fe6f32460a8dbb1380405ea45de2c7ebaee1ad62",
+  "profiles_sha256": "ba9981e3e02e211d21d75585c3c9511bf253473335e62e9fc16c72aac4d2ae72",
+  "dates": [
+    "2018-03-17",
+    "2018-06-17",
+    "2018-09-17",
+    "2018-12-17"
+  ],
+  "site": "solar3",
+  "pv_origin": "NSRDB_SAM_simulation",
+  "load_origin": "ERCOT_zone_observation_scaled",
+  "numeric_realization": "P50 forecast reused as controlled actual",
+  "limitation": "New dispatch dates, same site/year and old synthetic language set; adjacent days are not independent sites or field validation."
+}

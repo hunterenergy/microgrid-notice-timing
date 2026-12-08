@@ -1,0 +1,180 @@
+{
+  "X01": {
+    "id": "X01",
+    "point": "normal",
+    "plausible": [
+      "normal",
+      "grid_early",
+      "grid_late",
+      "grid_short",
+      "grid_long",
+      "gen_early",
+      "gen_late",
+      "gen_half"
+    ],
+    "confidence": 0.125,
+    "parser": "fixed_rule_v1"
+  },
+  "X02": {
+    "id": "X02",
+    "point": "normal",
+    "plausible": [
+      "normal",
+      "grid_early",
+      "grid_late",
+      "grid_short",
+      "grid_long",
+      "gen_early",
+      "gen_late",
+      "gen_half"
+    ],
+    "confidence": 0.125,
+    "parser": "fixed_rule_v1"
+  },
+  "X03": {
+    "id": "X03",
+    "point": "gen_half",
+    "plausible": [
+      "gen_half"
+    ],
+    "confidence": 1.0,
+    "parser": "fixed_rule_v1"
+  },
+  "X04": {
+    "id": "X04",
+    "point": "normal",
+    "plausible": [
+      "normal",
+      "grid_early",
+      "grid_late",
+      "grid_short",
+      "grid_long",
+      "gen_early",
+      "gen_late",
+      "gen_half"
+    ],
+    "confidence": 0.125,
+    "parser": "fixed_rule_v1"
+  },
+  "X05": {
+    "id": "X05",
+    "point": "normal",
+    "plausible": [
+      "normal",
+      "grid_early",
+      "grid_late",
+      "grid_short",
+      "grid_long",
+      "gen_early",
+      "gen_late",
+      "gen_half"
+    ],
+    "confidence": 0.125,
+    "parser": "fixed_rule_v1"
+  },
+  "X06": {
+    "id": "X06",
+    "point": "normal",
+    "plausible": [
+      "normal",
+      "grid_early",
+      "grid_late",
+      "grid_short",
+      "grid_long",
+      "gen_early",
+      "gen_late",
+      "gen_half"
+    ],
+    "confidence": 0.125,
+    "parser": "fixed_rule_v1"
+  },
+  "X07": {
+    "id": "X07",
+    "point": "normal",
+    "plausible": [
+      "normal",
+      "grid_early",
+      "grid_late",
+      "grid_short",
+      "grid_long",
+      "gen_early",
+      "gen_late",
+      "gen_half"
+    ],
+    "confidence": 0.125,
+    "parser": "fixed_rule_v1"
+  },
+  "X08": {
+    "id": "X08",
+    "point": "normal",
+    "plausible": [
+      "normal",
+      "grid_early",
+      "grid_late",
+      "grid_short",
+      "grid_long",
+      "gen_early",
+      "gen_late",
+      "gen_half"
+    ],
+    "confidence": 0.125,
+    "parser": "fixed_rule_v1"
+  },
+  "X09": {
+    "id": "X09",
+    "point": "normal",
+    "plausible": [
+      "normal",
+      "grid_early",
+      "grid_late",
+      "grid_short",
+      "grid_long",
+      "gen_early",
+      "gen_late",
+      "gen_half"
+    ],
+    "confidence": 0.125,
+    "parser": "fixed_rule_v1"
+  },
+  "X10": {
+    "id": "X10",
+    "point": "normal",
+    "plausible": [
+      "normal",
+      "grid_early",
+      "grid_late",
+      "grid_short",
+      "grid_long",
+      "gen_early",
+      "gen_late",
+      "gen_half"
+    ],
+    "confidence": 0.125,
+    "parser": "fixed_rule_v1"
+  },
+  "X11": {
+    "id": "X11",
+    "point": "normal",
+    "plausible": [
+      "normal",
+      "grid_early",
+      "grid_late",
+      "grid_short",
+      "grid_long",
+      "gen_early",
+      "gen_late",
+      "gen_half"
+    ],
+    "confidence": 0.125,
+    "parser": "fixed_rule_v1"
+  },
+  "X12": {
+    "id": "X12",
+    "point": "gen_half",
+    "plausible": [
+      "gen_half"
+    ],
+    "confidence": 1.0,
+    "parser": "fixed_rule_v1"
+  }
+}

@@ -1,0 +1,1586 @@
+[
+  {
+    "profile_id": "solar3_2018-03-17",
+    "date": "2018-03-17",
+    "initial_mwh": 0.5,
+    "notice_id": "X01",
+    "llm_candidates": [
+      "grid_short",
+      "grid_early",
+      "grid_long"
+    ],
+    "llm_contains_gen_late": false,
+    "gold_offline_only": [
+      "grid_early",
+      "grid_short",
+      "grid_long"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-03-17",
+    "date": "2018-03-17",
+    "initial_mwh": 0.5,
+    "notice_id": "X02",
+    "llm_candidates": [
+      "normal",
+      "grid_early",
+      "gen_early"
+    ],
+    "llm_contains_gen_late": false,
+    "gold_offline_only": [
+      "normal",
+      "grid_early",
+      "gen_early"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-03-17",
+    "date": "2018-03-17",
+    "initial_mwh": 0.5,
+    "notice_id": "X03",
+    "llm_candidates": [
+      "normal",
+      "gen_early",
+      "gen_half"
+    ],
+    "llm_contains_gen_late": false,
+    "gold_offline_only": [
+      "normal",
+      "gen_early",
+      "gen_half"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-03-17",
+    "date": "2018-03-17",
+    "initial_mwh": 0.5,
+    "notice_id": "X04",
+    "llm_candidates": [
+      "normal",
+      "grid_late",
+      "gen_late"
+    ],
+    "llm_contains_gen_late": true,
+    "gold_offline_only": [
+      "normal",
+      "grid_late",
+      "gen_late"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-03-17",
+    "date": "2018-03-17",
+    "initial_mwh": 0.5,
+    "notice_id": "X05",
+    "llm_candidates": [
+      "grid_early",
+      "grid_late"
+    ],
+    "llm_contains_gen_late": false,
+    "gold_offline_only": [
+      "grid_early",
+      "grid_late"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-03-17",
+    "date": "2018-03-17",
+    "initial_mwh": 0.5,
+    "notice_id": "X06",
+    "llm_candidates": [
+      "grid_early",
+      "gen_early"
+    ],
+    "llm_contains_gen_late": false,
+    "gold_offline_only": [
+      "grid_early",
+      "gen_early"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-03-17",
+    "date": "2018-03-17",
+    "initial_mwh": 0.5,
+    "notice_id": "X07",
+    "llm_candidates": [
+      "normal",
+      "grid_early",
+      "grid_late",
+      "grid_short",
+      "grid_long",
+      "gen_early",
+      "gen_late",
+      "gen_half"
+    ],
+    "llm_contains_gen_late": true,
+    "gold_offline_only": [
+      "gen_early",
+      "gen_half"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-03-17",
+    "date": "2018-03-17",
+    "initial_mwh": 0.5,
+    "notice_id": "X08",
+    "llm_candidates": [
+      "grid_short",
+      "grid_long"
+    ],
+    "llm_contains_gen_late": false,
+    "gold_offline_only": [
+      "grid_short",
+      "grid_long"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-03-17",
+    "date": "2018-03-17",
+    "initial_mwh": 0.5,
+    "notice_id": "X09",
+    "llm_candidates": [
+      "grid_short"
+    ],
+    "llm_contains_gen_late": false,
+    "gold_offline_only": [
+      "grid_short"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-03-17",
+    "date": "2018-03-17",
+    "initial_mwh": 0.5,
+    "notice_id": "X10",
+    "llm_candidates": [
+      "normal"
+    ],
+    "llm_contains_gen_late": false,
+    "gold_offline_only": [
+      "normal"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-03-17",
+    "date": "2018-03-17",
+    "initial_mwh": 0.5,
+    "notice_id": "X11",
+    "llm_candidates": [
+      "gen_late"
+    ],
+    "llm_contains_gen_late": true,
+    "gold_offline_only": [
+      "gen_late"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-03-17",
+    "date": "2018-03-17",
+    "initial_mwh": 0.5,
+    "notice_id": "X12",
+    "llm_candidates": [
+      "gen_half"
+    ],
+    "llm_contains_gen_late": false,
+    "gold_offline_only": [
+      "gen_half"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-03-17",
+    "date": "2018-03-17",
+    "initial_mwh": 1.5,
+    "notice_id": "X01",
+    "llm_candidates": [
+      "grid_short",
+      "grid_early",
+      "grid_long"
+    ],
+    "llm_contains_gen_late": false,
+    "gold_offline_only": [
+      "grid_early",
+      "grid_short",
+      "grid_long"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-03-17",
+    "date": "2018-03-17",
+    "initial_mwh": 1.5,
+    "notice_id": "X02",
+    "llm_candidates": [
+      "normal",
+      "grid_early",
+      "gen_early"
+    ],
+    "llm_contains_gen_late": false,
+    "gold_offline_only": [
+      "normal",
+      "grid_early",
+      "gen_early"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-03-17",
+    "date": "2018-03-17",
+    "initial_mwh": 1.5,
+    "notice_id": "X03",
+    "llm_candidates": [
+      "normal",
+      "gen_early",
+      "gen_half"
+    ],
+    "llm_contains_gen_late": false,
+    "gold_offline_only": [
+      "normal",
+      "gen_early",
+      "gen_half"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-03-17",
+    "date": "2018-03-17",
+    "initial_mwh": 1.5,
+    "notice_id": "X04",
+    "llm_candidates": [
+      "normal",
+      "grid_late",
+      "gen_late"
+    ],
+    "llm_contains_gen_late": true,
+    "gold_offline_only": [
+      "normal",
+      "grid_late",
+      "gen_late"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-03-17",
+    "date": "2018-03-17",
+    "initial_mwh": 1.5,
+    "notice_id": "X05",
+    "llm_candidates": [
+      "grid_early",
+      "grid_late"
+    ],
+    "llm_contains_gen_late": false,
+    "gold_offline_only": [
+      "grid_early",
+      "grid_late"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-03-17",
+    "date": "2018-03-17",
+    "initial_mwh": 1.5,
+    "notice_id": "X06",
+    "llm_candidates": [
+      "grid_early",
+      "gen_early"
+    ],
+    "llm_contains_gen_late": false,
+    "gold_offline_only": [
+      "grid_early",
+      "gen_early"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-03-17",
+    "date": "2018-03-17",
+    "initial_mwh": 1.5,
+    "notice_id": "X07",
+    "llm_candidates": [
+      "normal",
+      "grid_early",
+      "grid_late",
+      "grid_short",
+      "grid_long",
+      "gen_early",
+      "gen_late",
+      "gen_half"
+    ],
+    "llm_contains_gen_late": true,
+    "gold_offline_only": [
+      "gen_early",
+      "gen_half"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-03-17",
+    "date": "2018-03-17",
+    "initial_mwh": 1.5,
+    "notice_id": "X08",
+    "llm_candidates": [
+      "grid_short",
+      "grid_long"
+    ],
+    "llm_contains_gen_late": false,
+    "gold_offline_only": [
+      "grid_short",
+      "grid_long"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-03-17",
+    "date": "2018-03-17",
+    "initial_mwh": 1.5,
+    "notice_id": "X09",
+    "llm_candidates": [
+      "grid_short"
+    ],
+    "llm_contains_gen_late": false,
+    "gold_offline_only": [
+      "grid_short"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-03-17",
+    "date": "2018-03-17",
+    "initial_mwh": 1.5,
+    "notice_id": "X10",
+    "llm_candidates": [
+      "normal"
+    ],
+    "llm_contains_gen_late": false,
+    "gold_offline_only": [
+      "normal"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-03-17",
+    "date": "2018-03-17",
+    "initial_mwh": 1.5,
+    "notice_id": "X11",
+    "llm_candidates": [
+      "gen_late"
+    ],
+    "llm_contains_gen_late": true,
+    "gold_offline_only": [
+      "gen_late"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-03-17",
+    "date": "2018-03-17",
+    "initial_mwh": 1.5,
+    "notice_id": "X12",
+    "llm_candidates": [
+      "gen_half"
+    ],
+    "llm_contains_gen_late": false,
+    "gold_offline_only": [
+      "gen_half"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-06-17",
+    "date": "2018-06-17",
+    "initial_mwh": 0.5,
+    "notice_id": "X01",
+    "llm_candidates": [
+      "grid_short",
+      "grid_early",
+      "grid_long"
+    ],
+    "llm_contains_gen_late": false,
+    "gold_offline_only": [
+      "grid_early",
+      "grid_short",
+      "grid_long"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-06-17",
+    "date": "2018-06-17",
+    "initial_mwh": 0.5,
+    "notice_id": "X02",
+    "llm_candidates": [
+      "normal",
+      "grid_early",
+      "gen_early"
+    ],
+    "llm_contains_gen_late": false,
+    "gold_offline_only": [
+      "normal",
+      "grid_early",
+      "gen_early"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-06-17",
+    "date": "2018-06-17",
+    "initial_mwh": 0.5,
+    "notice_id": "X03",
+    "llm_candidates": [
+      "normal",
+      "gen_early",
+      "gen_half"
+    ],
+    "llm_contains_gen_late": false,
+    "gold_offline_only": [
+      "normal",
+      "gen_early",
+      "gen_half"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-06-17",
+    "date": "2018-06-17",
+    "initial_mwh": 0.5,
+    "notice_id": "X04",
+    "llm_candidates": [
+      "normal",
+      "grid_late",
+      "gen_late"
+    ],
+    "llm_contains_gen_late": true,
+    "gold_offline_only": [
+      "normal",
+      "grid_late",
+      "gen_late"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-06-17",
+    "date": "2018-06-17",
+    "initial_mwh": 0.5,
+    "notice_id": "X05",
+    "llm_candidates": [
+      "grid_early",
+      "grid_late"
+    ],
+    "llm_contains_gen_late": false,
+    "gold_offline_only": [
+      "grid_early",
+      "grid_late"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-06-17",
+    "date": "2018-06-17",
+    "initial_mwh": 0.5,
+    "notice_id": "X06",
+    "llm_candidates": [
+      "grid_early",
+      "gen_early"
+    ],
+    "llm_contains_gen_late": false,
+    "gold_offline_only": [
+      "grid_early",
+      "gen_early"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-06-17",
+    "date": "2018-06-17",
+    "initial_mwh": 0.5,
+    "notice_id": "X07",
+    "llm_candidates": [
+      "normal",
+      "grid_early",
+      "grid_late",
+      "grid_short",
+      "grid_long",
+      "gen_early",
+      "gen_late",
+      "gen_half"
+    ],
+    "llm_contains_gen_late": true,
+    "gold_offline_only": [
+      "gen_early",
+      "gen_half"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-06-17",
+    "date": "2018-06-17",
+    "initial_mwh": 0.5,
+    "notice_id": "X08",
+    "llm_candidates": [
+      "grid_short",
+      "grid_long"
+    ],
+    "llm_contains_gen_late": false,
+    "gold_offline_only": [
+      "grid_short",
+      "grid_long"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-06-17",
+    "date": "2018-06-17",
+    "initial_mwh": 0.5,
+    "notice_id": "X09",
+    "llm_candidates": [
+      "grid_short"
+    ],
+    "llm_contains_gen_late": false,
+    "gold_offline_only": [
+      "grid_short"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-06-17",
+    "date": "2018-06-17",
+    "initial_mwh": 0.5,
+    "notice_id": "X10",
+    "llm_candidates": [
+      "normal"
+    ],
+    "llm_contains_gen_late": false,
+    "gold_offline_only": [
+      "normal"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-06-17",
+    "date": "2018-06-17",
+    "initial_mwh": 0.5,
+    "notice_id": "X11",
+    "llm_candidates": [
+      "gen_late"
+    ],
+    "llm_contains_gen_late": true,
+    "gold_offline_only": [
+      "gen_late"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-06-17",
+    "date": "2018-06-17",
+    "initial_mwh": 0.5,
+    "notice_id": "X12",
+    "llm_candidates": [
+      "gen_half"
+    ],
+    "llm_contains_gen_late": false,
+    "gold_offline_only": [
+      "gen_half"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-06-17",
+    "date": "2018-06-17",
+    "initial_mwh": 1.5,
+    "notice_id": "X01",
+    "llm_candidates": [
+      "grid_short",
+      "grid_early",
+      "grid_long"
+    ],
+    "llm_contains_gen_late": false,
+    "gold_offline_only": [
+      "grid_early",
+      "grid_short",
+      "grid_long"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-06-17",
+    "date": "2018-06-17",
+    "initial_mwh": 1.5,
+    "notice_id": "X02",
+    "llm_candidates": [
+      "normal",
+      "grid_early",
+      "gen_early"
+    ],
+    "llm_contains_gen_late": false,
+    "gold_offline_only": [
+      "normal",
+      "grid_early",
+      "gen_early"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-06-17",
+    "date": "2018-06-17",
+    "initial_mwh": 1.5,
+    "notice_id": "X03",
+    "llm_candidates": [
+      "normal",
+      "gen_early",
+      "gen_half"
+    ],
+    "llm_contains_gen_late": false,
+    "gold_offline_only": [
+      "normal",
+      "gen_early",
+      "gen_half"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-06-17",
+    "date": "2018-06-17",
+    "initial_mwh": 1.5,
+    "notice_id": "X04",
+    "llm_candidates": [
+      "normal",
+      "grid_late",
+      "gen_late"
+    ],
+    "llm_contains_gen_late": true,
+    "gold_offline_only": [
+      "normal",
+      "grid_late",
+      "gen_late"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-06-17",
+    "date": "2018-06-17",
+    "initial_mwh": 1.5,
+    "notice_id": "X05",
+    "llm_candidates": [
+      "grid_early",
+      "grid_late"
+    ],
+    "llm_contains_gen_late": false,
+    "gold_offline_only": [
+      "grid_early",
+      "grid_late"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-06-17",
+    "date": "2018-06-17",
+    "initial_mwh": 1.5,
+    "notice_id": "X06",
+    "llm_candidates": [
+      "grid_early",
+      "gen_early"
+    ],
+    "llm_contains_gen_late": false,
+    "gold_offline_only": [
+      "grid_early",
+      "gen_early"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-06-17",
+    "date": "2018-06-17",
+    "initial_mwh": 1.5,
+    "notice_id": "X07",
+    "llm_candidates": [
+      "normal",
+      "grid_early",
+      "grid_late",
+      "grid_short",
+      "grid_long",
+      "gen_early",
+      "gen_late",
+      "gen_half"
+    ],
+    "llm_contains_gen_late": true,
+    "gold_offline_only": [
+      "gen_early",
+      "gen_half"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-06-17",
+    "date": "2018-06-17",
+    "initial_mwh": 1.5,
+    "notice_id": "X08",
+    "llm_candidates": [
+      "grid_short",
+      "grid_long"
+    ],
+    "llm_contains_gen_late": false,
+    "gold_offline_only": [
+      "grid_short",
+      "grid_long"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-06-17",
+    "date": "2018-06-17",
+    "initial_mwh": 1.5,
+    "notice_id": "X09",
+    "llm_candidates": [
+      "grid_short"
+    ],
+    "llm_contains_gen_late": false,
+    "gold_offline_only": [
+      "grid_short"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-06-17",
+    "date": "2018-06-17",
+    "initial_mwh": 1.5,
+    "notice_id": "X10",
+    "llm_candidates": [
+      "normal"
+    ],
+    "llm_contains_gen_late": false,
+    "gold_offline_only": [
+      "normal"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-06-17",
+    "date": "2018-06-17",
+    "initial_mwh": 1.5,
+    "notice_id": "X11",
+    "llm_candidates": [
+      "gen_late"
+    ],
+    "llm_contains_gen_late": true,
+    "gold_offline_only": [
+      "gen_late"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-06-17",
+    "date": "2018-06-17",
+    "initial_mwh": 1.5,
+    "notice_id": "X12",
+    "llm_candidates": [
+      "gen_half"
+    ],
+    "llm_contains_gen_late": false,
+    "gold_offline_only": [
+      "gen_half"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-09-17",
+    "date": "2018-09-17",
+    "initial_mwh": 0.5,
+    "notice_id": "X01",
+    "llm_candidates": [
+      "grid_short",
+      "grid_early",
+      "grid_long"
+    ],
+    "llm_contains_gen_late": false,
+    "gold_offline_only": [
+      "grid_early",
+      "grid_short",
+      "grid_long"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-09-17",
+    "date": "2018-09-17",
+    "initial_mwh": 0.5,
+    "notice_id": "X02",
+    "llm_candidates": [
+      "normal",
+      "grid_early",
+      "gen_early"
+    ],
+    "llm_contains_gen_late": false,
+    "gold_offline_only": [
+      "normal",
+      "grid_early",
+      "gen_early"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-09-17",
+    "date": "2018-09-17",
+    "initial_mwh": 0.5,
+    "notice_id": "X03",
+    "llm_candidates": [
+      "normal",
+      "gen_early",
+      "gen_half"
+    ],
+    "llm_contains_gen_late": false,
+    "gold_offline_only": [
+      "normal",
+      "gen_early",
+      "gen_half"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-09-17",
+    "date": "2018-09-17",
+    "initial_mwh": 0.5,
+    "notice_id": "X04",
+    "llm_candidates": [
+      "normal",
+      "grid_late",
+      "gen_late"
+    ],
+    "llm_contains_gen_late": true,
+    "gold_offline_only": [
+      "normal",
+      "grid_late",
+      "gen_late"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-09-17",
+    "date": "2018-09-17",
+    "initial_mwh": 0.5,
+    "notice_id": "X05",
+    "llm_candidates": [
+      "grid_early",
+      "grid_late"
+    ],
+    "llm_contains_gen_late": false,
+    "gold_offline_only": [
+      "grid_early",
+      "grid_late"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-09-17",
+    "date": "2018-09-17",
+    "initial_mwh": 0.5,
+    "notice_id": "X06",
+    "llm_candidates": [
+      "grid_early",
+      "gen_early"
+    ],
+    "llm_contains_gen_late": false,
+    "gold_offline_only": [
+      "grid_early",
+      "gen_early"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-09-17",
+    "date": "2018-09-17",
+    "initial_mwh": 0.5,
+    "notice_id": "X07",
+    "llm_candidates": [
+      "normal",
+      "grid_early",
+      "grid_late",
+      "grid_short",
+      "grid_long",
+      "gen_early",
+      "gen_late",
+      "gen_half"
+    ],
+    "llm_contains_gen_late": true,
+    "gold_offline_only": [
+      "gen_early",
+      "gen_half"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-09-17",
+    "date": "2018-09-17",
+    "initial_mwh": 0.5,
+    "notice_id": "X08",
+    "llm_candidates": [
+      "grid_short",
+      "grid_long"
+    ],
+    "llm_contains_gen_late": false,
+    "gold_offline_only": [
+      "grid_short",
+      "grid_long"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-09-17",
+    "date": "2018-09-17",
+    "initial_mwh": 0.5,
+    "notice_id": "X09",
+    "llm_candidates": [
+      "grid_short"
+    ],
+    "llm_contains_gen_late": false,
+    "gold_offline_only": [
+      "grid_short"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-09-17",
+    "date": "2018-09-17",
+    "initial_mwh": 0.5,
+    "notice_id": "X10",
+    "llm_candidates": [
+      "normal"
+    ],
+    "llm_contains_gen_late": false,
+    "gold_offline_only": [
+      "normal"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-09-17",
+    "date": "2018-09-17",
+    "initial_mwh": 0.5,
+    "notice_id": "X11",
+    "llm_candidates": [
+      "gen_late"
+    ],
+    "llm_contains_gen_late": true,
+    "gold_offline_only": [
+      "gen_late"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-09-17",
+    "date": "2018-09-17",
+    "initial_mwh": 0.5,
+    "notice_id": "X12",
+    "llm_candidates": [
+      "gen_half"
+    ],
+    "llm_contains_gen_late": false,
+    "gold_offline_only": [
+      "gen_half"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-09-17",
+    "date": "2018-09-17",
+    "initial_mwh": 1.5,
+    "notice_id": "X01",
+    "llm_candidates": [
+      "grid_short",
+      "grid_early",
+      "grid_long"
+    ],
+    "llm_contains_gen_late": false,
+    "gold_offline_only": [
+      "grid_early",
+      "grid_short",
+      "grid_long"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-09-17",
+    "date": "2018-09-17",
+    "initial_mwh": 1.5,
+    "notice_id": "X02",
+    "llm_candidates": [
+      "normal",
+      "grid_early",
+      "gen_early"
+    ],
+    "llm_contains_gen_late": false,
+    "gold_offline_only": [
+      "normal",
+      "grid_early",
+      "gen_early"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-09-17",
+    "date": "2018-09-17",
+    "initial_mwh": 1.5,
+    "notice_id": "X03",
+    "llm_candidates": [
+      "normal",
+      "gen_early",
+      "gen_half"
+    ],
+    "llm_contains_gen_late": false,
+    "gold_offline_only": [
+      "normal",
+      "gen_early",
+      "gen_half"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-09-17",
+    "date": "2018-09-17",
+    "initial_mwh": 1.5,
+    "notice_id": "X04",
+    "llm_candidates": [
+      "normal",
+      "grid_late",
+      "gen_late"
+    ],
+    "llm_contains_gen_late": true,
+    "gold_offline_only": [
+      "normal",
+      "grid_late",
+      "gen_late"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-09-17",
+    "date": "2018-09-17",
+    "initial_mwh": 1.5,
+    "notice_id": "X05",
+    "llm_candidates": [
+      "grid_early",
+      "grid_late"
+    ],
+    "llm_contains_gen_late": false,
+    "gold_offline_only": [
+      "grid_early",
+      "grid_late"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-09-17",
+    "date": "2018-09-17",
+    "initial_mwh": 1.5,
+    "notice_id": "X06",
+    "llm_candidates": [
+      "grid_early",
+      "gen_early"
+    ],
+    "llm_contains_gen_late": false,
+    "gold_offline_only": [
+      "grid_early",
+      "gen_early"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-09-17",
+    "date": "2018-09-17",
+    "initial_mwh": 1.5,
+    "notice_id": "X07",
+    "llm_candidates": [
+      "normal",
+      "grid_early",
+      "grid_late",
+      "grid_short",
+      "grid_long",
+      "gen_early",
+      "gen_late",
+      "gen_half"
+    ],
+    "llm_contains_gen_late": true,
+    "gold_offline_only": [
+      "gen_early",
+      "gen_half"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-09-17",
+    "date": "2018-09-17",
+    "initial_mwh": 1.5,
+    "notice_id": "X08",
+    "llm_candidates": [
+      "grid_short",
+      "grid_long"
+    ],
+    "llm_contains_gen_late": false,
+    "gold_offline_only": [
+      "grid_short",
+      "grid_long"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-09-17",
+    "date": "2018-09-17",
+    "initial_mwh": 1.5,
+    "notice_id": "X09",
+    "llm_candidates": [
+      "grid_short"
+    ],
+    "llm_contains_gen_late": false,
+    "gold_offline_only": [
+      "grid_short"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-09-17",
+    "date": "2018-09-17",
+    "initial_mwh": 1.5,
+    "notice_id": "X10",
+    "llm_candidates": [
+      "normal"
+    ],
+    "llm_contains_gen_late": false,
+    "gold_offline_only": [
+      "normal"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-09-17",
+    "date": "2018-09-17",
+    "initial_mwh": 1.5,
+    "notice_id": "X11",
+    "llm_candidates": [
+      "gen_late"
+    ],
+    "llm_contains_gen_late": true,
+    "gold_offline_only": [
+      "gen_late"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-09-17",
+    "date": "2018-09-17",
+    "initial_mwh": 1.5,
+    "notice_id": "X12",
+    "llm_candidates": [
+      "gen_half"
+    ],
+    "llm_contains_gen_late": false,
+    "gold_offline_only": [
+      "gen_half"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-12-17",
+    "date": "2018-12-17",
+    "initial_mwh": 0.5,
+    "notice_id": "X01",
+    "llm_candidates": [
+      "grid_short",
+      "grid_early",
+      "grid_long"
+    ],
+    "llm_contains_gen_late": false,
+    "gold_offline_only": [
+      "grid_early",
+      "grid_short",
+      "grid_long"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-12-17",
+    "date": "2018-12-17",
+    "initial_mwh": 0.5,
+    "notice_id": "X02",
+    "llm_candidates": [
+      "normal",
+      "grid_early",
+      "gen_early"
+    ],
+    "llm_contains_gen_late": false,
+    "gold_offline_only": [
+      "normal",
+      "grid_early",
+      "gen_early"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-12-17",
+    "date": "2018-12-17",
+    "initial_mwh": 0.5,
+    "notice_id": "X03",
+    "llm_candidates": [
+      "normal",
+      "gen_early",
+      "gen_half"
+    ],
+    "llm_contains_gen_late": false,
+    "gold_offline_only": [
+      "normal",
+      "gen_early",
+      "gen_half"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-12-17",
+    "date": "2018-12-17",
+    "initial_mwh": 0.5,
+    "notice_id": "X04",
+    "llm_candidates": [
+      "normal",
+      "grid_late",
+      "gen_late"
+    ],
+    "llm_contains_gen_late": true,
+    "gold_offline_only": [
+      "normal",
+      "grid_late",
+      "gen_late"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-12-17",
+    "date": "2018-12-17",
+    "initial_mwh": 0.5,
+    "notice_id": "X05",
+    "llm_candidates": [
+      "grid_early",
+      "grid_late"
+    ],
+    "llm_contains_gen_late": false,
+    "gold_offline_only": [
+      "grid_early",
+      "grid_late"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-12-17",
+    "date": "2018-12-17",
+    "initial_mwh": 0.5,
+    "notice_id": "X06",
+    "llm_candidates": [
+      "grid_early",
+      "gen_early"
+    ],
+    "llm_contains_gen_late": false,
+    "gold_offline_only": [
+      "grid_early",
+      "gen_early"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-12-17",
+    "date": "2018-12-17",
+    "initial_mwh": 0.5,
+    "notice_id": "X07",
+    "llm_candidates": [
+      "normal",
+      "grid_early",
+      "grid_late",
+      "grid_short",
+      "grid_long",
+      "gen_early",
+      "gen_late",
+      "gen_half"
+    ],
+    "llm_contains_gen_late": true,
+    "gold_offline_only": [
+      "gen_early",
+      "gen_half"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-12-17",
+    "date": "2018-12-17",
+    "initial_mwh": 0.5,
+    "notice_id": "X08",
+    "llm_candidates": [
+      "grid_short",
+      "grid_long"
+    ],
+    "llm_contains_gen_late": false,
+    "gold_offline_only": [
+      "grid_short",
+      "grid_long"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-12-17",
+    "date": "2018-12-17",
+    "initial_mwh": 0.5,
+    "notice_id": "X09",
+    "llm_candidates": [
+      "grid_short"
+    ],
+    "llm_contains_gen_late": false,
+    "gold_offline_only": [
+      "grid_short"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-12-17",
+    "date": "2018-12-17",
+    "initial_mwh": 0.5,
+    "notice_id": "X10",
+    "llm_candidates": [
+      "normal"
+    ],
+    "llm_contains_gen_late": false,
+    "gold_offline_only": [
+      "normal"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-12-17",
+    "date": "2018-12-17",
+    "initial_mwh": 0.5,
+    "notice_id": "X11",
+    "llm_candidates": [
+      "gen_late"
+    ],
+    "llm_contains_gen_late": true,
+    "gold_offline_only": [
+      "gen_late"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-12-17",
+    "date": "2018-12-17",
+    "initial_mwh": 0.5,
+    "notice_id": "X12",
+    "llm_candidates": [
+      "gen_half"
+    ],
+    "llm_contains_gen_late": false,
+    "gold_offline_only": [
+      "gen_half"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-12-17",
+    "date": "2018-12-17",
+    "initial_mwh": 1.5,
+    "notice_id": "X01",
+    "llm_candidates": [
+      "grid_short",
+      "grid_early",
+      "grid_long"
+    ],
+    "llm_contains_gen_late": false,
+    "gold_offline_only": [
+      "grid_early",
+      "grid_short",
+      "grid_long"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-12-17",
+    "date": "2018-12-17",
+    "initial_mwh": 1.5,
+    "notice_id": "X02",
+    "llm_candidates": [
+      "normal",
+      "grid_early",
+      "gen_early"
+    ],
+    "llm_contains_gen_late": false,
+    "gold_offline_only": [
+      "normal",
+      "grid_early",
+      "gen_early"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-12-17",
+    "date": "2018-12-17",
+    "initial_mwh": 1.5,
+    "notice_id": "X03",
+    "llm_candidates": [
+      "normal",
+      "gen_early",
+      "gen_half"
+    ],
+    "llm_contains_gen_late": false,
+    "gold_offline_only": [
+      "normal",
+      "gen_early",
+      "gen_half"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-12-17",
+    "date": "2018-12-17",
+    "initial_mwh": 1.5,
+    "notice_id": "X04",
+    "llm_candidates": [
+      "normal",
+      "grid_late",
+      "gen_late"
+    ],
+    "llm_contains_gen_late": true,
+    "gold_offline_only": [
+      "normal",
+      "grid_late",
+      "gen_late"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-12-17",
+    "date": "2018-12-17",
+    "initial_mwh": 1.5,
+    "notice_id": "X05",
+    "llm_candidates": [
+      "grid_early",
+      "grid_late"
+    ],
+    "llm_contains_gen_late": false,
+    "gold_offline_only": [
+      "grid_early",
+      "grid_late"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-12-17",
+    "date": "2018-12-17",
+    "initial_mwh": 1.5,
+    "notice_id": "X06",
+    "llm_candidates": [
+      "grid_early",
+      "gen_early"
+    ],
+    "llm_contains_gen_late": false,
+    "gold_offline_only": [
+      "grid_early",
+      "gen_early"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-12-17",
+    "date": "2018-12-17",
+    "initial_mwh": 1.5,
+    "notice_id": "X07",
+    "llm_candidates": [
+      "normal",
+      "grid_early",
+      "grid_late",
+      "grid_short",
+      "grid_long",
+      "gen_early",
+      "gen_late",
+      "gen_half"
+    ],
+    "llm_contains_gen_late": true,
+    "gold_offline_only": [
+      "gen_early",
+      "gen_half"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-12-17",
+    "date": "2018-12-17",
+    "initial_mwh": 1.5,
+    "notice_id": "X08",
+    "llm_candidates": [
+      "grid_short",
+      "grid_long"
+    ],
+    "llm_contains_gen_late": false,
+    "gold_offline_only": [
+      "grid_short",
+      "grid_long"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-12-17",
+    "date": "2018-12-17",
+    "initial_mwh": 1.5,
+    "notice_id": "X09",
+    "llm_candidates": [
+      "grid_short"
+    ],
+    "llm_contains_gen_late": false,
+    "gold_offline_only": [
+      "grid_short"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-12-17",
+    "date": "2018-12-17",
+    "initial_mwh": 1.5,
+    "notice_id": "X10",
+    "llm_candidates": [
+      "normal"
+    ],
+    "llm_contains_gen_late": false,
+    "gold_offline_only": [
+      "normal"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-12-17",
+    "date": "2018-12-17",
+    "initial_mwh": 1.5,
+    "notice_id": "X11",
+    "llm_candidates": [
+      "gen_late"
+    ],
+    "llm_contains_gen_late": true,
+    "gold_offline_only": [
+      "gen_late"
+    ],
+    "coverage_audit_only": true
+  },
+  {
+    "profile_id": "solar3_2018-12-17",
+    "date": "2018-12-17",
+    "initial_mwh": 1.5,
+    "notice_id": "X12",
+    "llm_candidates": [
+      "gen_half"
+    ],
+    "llm_contains_gen_late": false,
+    "gold_offline_only": [
+      "gen_half"
+    ],
+    "coverage_audit_only": true
+  }
+]

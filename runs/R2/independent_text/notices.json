@@ -1,0 +1,254 @@
+[
+  {
+    "id": "X01",
+    "split": "independent",
+    "text": "夜间并网接口检修从本调度日02:00开始，微燃机照常可用。班组还在核定恢复工时，目前保留两小时、四小时和六小时三种计划，对应04:00、06:00或08:00恢复；尚不能删去其中任何一项，也没有取消检修的安排。",
+    "candidates": [
+      "normal",
+      "grid_early",
+      "grid_late",
+      "grid_short",
+      "grid_long",
+      "gen_early",
+      "gen_late",
+      "gen_half"
+    ],
+    "gold_plausible": [
+      "grid_short",
+      "grid_early",
+      "grid_long"
+    ],
+    "family": "three_duration_plans",
+    "synthetic": true
+  },
+  {
+    "id": "X02",
+    "split": "independent",
+    "text": "本调度日02:00—06:00的作业安排暂缓定案。可选项只有三项：本次不做作业、仅退出并网接口、仅停微燃机，须三选一；当前三项均未排除。除最终选中的设备外，本时段及其余时段设备均按正常可用处理。",
+    "candidates": [
+      "normal",
+      "grid_early",
+      "grid_late",
+      "grid_short",
+      "grid_long",
+      "gen_early",
+      "gen_late",
+      "gen_half"
+    ],
+    "gold_plausible": [
+      "normal",
+      "grid_early",
+      "gen_early"
+    ],
+    "family": "three_asset_or_cancel_plans",
+    "synthetic": true
+  },
+  {
+    "id": "X03",
+    "split": "independent",
+    "text": "关于微燃机的夜间检查，技术组提交了三套仍有效的处理意见：保持正常运行；在本调度日02:00至06:00停机；或同一时段把出力上限压到400千瓦。负责人尚未选定意见。并网接口及其他时段不受影响。",
+    "candidates": [
+      "normal",
+      "grid_early",
+      "grid_late",
+      "grid_short",
+      "grid_long",
+      "gen_early",
+      "gen_late",
+      "gen_half"
+    ],
+    "gold_plausible": [
+      "normal",
+      "gen_early",
+      "gen_half"
+    ],
+    "family": "three_generator_modes",
+    "synthetic": true
+  },
+  {
+    "id": "X04",
+    "split": "independent",
+    "text": "晚班交接：本调度日18:00—22:00是否安排隔离尚无结论。目前允许全天维持正常，也允许在这四小时内只断开并网接口，或只将微燃机退出运行。三种安排仍在讨论，不会同时退出两台设备，其他时间无新增限制。",
+    "candidates": [
+      "normal",
+      "grid_early",
+      "grid_late",
+      "grid_short",
+      "grid_long",
+      "gen_early",
+      "gen_late",
+      "gen_half"
+    ],
+    "gold_plausible": [
+      "normal",
+      "grid_late",
+      "gen_late"
+    ],
+    "family": "three_evening_plans",
+    "synthetic": true
+  },
+  {
+    "id": "X05",
+    "split": "independent",
+    "text": "并网接口检修已经确定要做，施工班组只差最后确认开工班次：本调度日02:00—06:00与18:00—22:00二选一，两段都不能据此排除。选中时段内接口不可用，另一时段正常；微燃机全天不受限。",
+    "candidates": [
+      "normal",
+      "grid_early",
+      "grid_late",
+      "grid_short",
+      "grid_long",
+      "gen_early",
+      "gen_late",
+      "gen_half"
+    ],
+    "gold_plausible": [
+      "grid_early",
+      "grid_late"
+    ],
+    "family": "two_time_windows",
+    "synthetic": true
+  },
+  {
+    "id": "X06",
+    "split": "independent",
+    "text": "本调度日02:00至06:00有一项确定的停用工作，但移交单的设备栏出现两版：一版写并网接口，一版写微燃机。两版尚待值长核实，目前只能确认其中一台停用，另一台正常，不能按两台都停安排；其他时段正常。",
+    "candidates": [
+      "normal",
+      "grid_early",
+      "grid_late",
+      "grid_short",
+      "grid_long",
+      "gen_early",
+      "gen_late",
+      "gen_half"
+    ],
+    "gold_plausible": [
+      "grid_early",
+      "gen_early"
+    ],
+    "family": "two_asset_versions",
+    "synthetic": true
+  },
+  {
+    "id": "X07",
+    "split": "independent",
+    "text": "微燃机今晚有条件运行方案尚在审批：本调度日02:00—06:00，要么完全停机，要么允许运行但最大出力限于0.4兆瓦，暂不接受原额定能力运行。两项均在待批清单中。并网接口正常，六点后恢复原可用状态。",
+    "candidates": [
+      "normal",
+      "grid_early",
+      "grid_late",
+      "grid_short",
+      "grid_long",
+      "gen_early",
+      "gen_late",
+      "gen_half"
+    ],
+    "gold_plausible": [
+      "gen_early",
+      "gen_half"
+    ],
+    "family": "two_generator_severity_plans",
+    "synthetic": true
+  },
+  {
+    "id": "X08",
+    "split": "independent",
+    "text": "并网接口本调度日02:00开始退出。已收到两个可执行的班组回报：短作业需两小时，完整作业需六小时；具体采用哪项仍待确认，四小时作业方案已被排除。接口在所选作业结束时恢复，微燃机及其他时间的设备状态正常。",
+    "candidates": [
+      "normal",
+      "grid_early",
+      "grid_late",
+      "grid_short",
+      "grid_long",
+      "gen_early",
+      "gen_late",
+      "gen_half"
+    ],
+    "gold_plausible": [
+      "grid_short",
+      "grid_long"
+    ],
+    "family": "two_relative_durations",
+    "synthetic": true
+  },
+  {
+    "id": "X09",
+    "split": "independent",
+    "text": "请以本条更正为准：此前所发并网接口本调度日02:00—08:00停用的安排已作废，现批准的停用时间缩短为02:00—04:00，04:00即可恢复。此次更正没有涉及微燃机，也没有其他新增限制。",
+    "candidates": [
+      "normal",
+      "grid_early",
+      "grid_late",
+      "grid_short",
+      "grid_long",
+      "gen_early",
+      "gen_late",
+      "gen_half"
+    ],
+    "gold_plausible": [
+      "grid_short"
+    ],
+    "family": "single_superseding_update",
+    "synthetic": true
+  },
+  {
+    "id": "X10",
+    "split": "independent",
+    "text": "撤销通知：原计划在本调度日02:00—06:00退出并网接口的工作已取消，该时段接口保持正常。微燃机亦无停机或降额安排。本次撤销后，本调度日所有设备均无新增可用性限制。",
+    "candidates": [
+      "normal",
+      "grid_early",
+      "grid_late",
+      "grid_short",
+      "grid_long",
+      "gen_early",
+      "gen_late",
+      "gen_half"
+    ],
+    "gold_plausible": [
+      "normal"
+    ],
+    "family": "single_explicit_cancellation",
+    "synthetic": true
+  },
+  {
+    "id": "X11",
+    "split": "independent",
+    "text": "转发材料里“本调度日02:00—06:00并网接口不可用”这一项属于邻站，请勿计入本站。本站经确认的唯一安排是微燃机18:00—22:00停运；本站并网接口全天正常，微燃机在其余时段正常。",
+    "candidates": [
+      "normal",
+      "grid_early",
+      "grid_late",
+      "grid_short",
+      "grid_long",
+      "gen_early",
+      "gen_late",
+      "gen_half"
+    ],
+    "gold_plausible": [
+      "gen_late"
+    ],
+    "family": "single_foreign_station_scope",
+    "synthetic": true
+  },
+  {
+    "id": "X12",
+    "split": "independent",
+    "text": "本调度日02:00生效的微燃机指令：自生效时刻起，最大出力按400千瓦执行，持续240分钟后恢复正常可用能力；此项是降额运行，设备没有退出。并网接口全天正常，微燃机除此之外无新增限制。",
+    "candidates": [
+      "normal",
+      "grid_early",
+      "grid_late",
+      "grid_short",
+      "grid_long",
+      "gen_early",
+      "gen_late",
+      "gen_half"
+    ],
+    "gold_plausible": [
+      "gen_half"
+    ],
+    "family": "single_relative_time_unit_conversion",
+    "synthetic": true
+  }
+]

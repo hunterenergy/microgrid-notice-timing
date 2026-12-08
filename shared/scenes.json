@@ -1,0 +1,91 @@
+[
+  {
+    "id": "normal",
+    "description": "设备正常，无新增可用性限制",
+    "events": []
+  },
+  {
+    "id": "grid_early",
+    "description": "并网接口02:00至06:00不可用",
+    "events": [
+      {
+        "asset": "grid",
+        "start": 2,
+        "end": 6,
+        "cap_mw": 0.0
+      }
+    ]
+  },
+  {
+    "id": "grid_late",
+    "description": "并网接口18:00至22:00不可用",
+    "events": [
+      {
+        "asset": "grid",
+        "start": 18,
+        "end": 22,
+        "cap_mw": 0.0
+      }
+    ]
+  },
+  {
+    "id": "grid_short",
+    "description": "并网接口02:00至04:00不可用",
+    "events": [
+      {
+        "asset": "grid",
+        "start": 2,
+        "end": 4,
+        "cap_mw": 0.0
+      }
+    ]
+  },
+  {
+    "id": "grid_long",
+    "description": "并网接口02:00至08:00不可用",
+    "events": [
+      {
+        "asset": "grid",
+        "start": 2,
+        "end": 8,
+        "cap_mw": 0.0
+      }
+    ]
+  },
+  {
+    "id": "gen_early",
+    "description": "微燃机02:00至06:00不可用，并网接口正常",
+    "events": [
+      {
+        "asset": "generator",
+        "start": 2,
+        "end": 6,
+        "cap_mw": 0.0
+      }
+    ]
+  },
+  {
+    "id": "gen_late",
+    "description": "微燃机18:00至22:00不可用，并网接口正常",
+    "events": [
+      {
+        "asset": "generator",
+        "start": 18,
+        "end": 22,
+        "cap_mw": 0.0
+      }
+    ]
+  },
+  {
+    "id": "gen_half",
+    "description": "微燃机02:00至06:00最大出力0.4MW，并网接口正常",
+    "events": [
+      {
+        "asset": "generator",
+        "start": 2,
+        "end": 6,
+        "cap_mw": 0.4
+      }
+    ]
+  }
+]

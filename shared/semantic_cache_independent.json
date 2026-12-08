@@ -1,0 +1,175 @@
+{
+  "X01": {
+    "id": "X01",
+    "point": "grid_early",
+    "plausible": [
+      "grid_short",
+      "grid_early",
+      "grid_long"
+    ],
+    "confidence": 0.33,
+    "evidence": "夜间并网接口检修从本调度日02:00开始...保留两小时、四小时和六小时三种计划，对应04:00、06:00或08:00恢复",
+    "reason": "并网接口检修始于02:00，恢复时间在04:00、06:00、08:00三种可能中尚未确定，故grid_short、grid_early、grid_long均合理，首选grid_early仅作为一种可能方案，无法确定。",
+    "schema_valid": true,
+    "evidence_verbatim": false,
+    "attempt": 19
+  },
+  "X02": {
+    "id": "X02",
+    "point": "normal",
+    "plausible": [
+      "normal",
+      "grid_early",
+      "gen_early"
+    ],
+    "confidence": 0.34,
+    "evidence": "可选项只有三项：本次不做作业、仅退出并网接口、仅停微燃机，须三选一；当前三项均未排除。",
+    "reason": "通知明确三选一且尚未定案，三种选项分别对应设备正常、并网接口02-06不可用、微燃机02-06不可用，但当前无法确定最终选择，因此以normal为首选且置信度很低。",
+    "schema_valid": true,
+    "evidence_verbatim": true,
+    "attempt": 20
+  },
+  "X03": {
+    "id": "X03",
+    "point": "normal",
+    "plausible": [
+      "normal",
+      "gen_early",
+      "gen_half"
+    ],
+    "confidence": 0.33,
+    "evidence": "关于微燃机的夜间检查，技术组提交了三套仍有效的处理意见：保持正常运行；在本调度日02:00至06:00停机；或同一时段把出力上限压到400千瓦。负责人尚未选定意见。并网接口及其他时段不受影响。",
+    "reason": "通知列举三套有效意见且未选定，对应正常、停机或降出力，并网接口正常，无理由排除任一候选，故三种解释均合理，首选正常仅为示意，置信度低表示无法区分。",
+    "schema_valid": true,
+    "evidence_verbatim": true,
+    "attempt": 21
+  },
+  "X04": {
+    "id": "X04",
+    "point": "normal",
+    "plausible": [
+      "normal",
+      "grid_late",
+      "gen_late"
+    ],
+    "confidence": 0.34,
+    "evidence": "目前允许全天维持正常，也允许在这四小时内只断开并网接口，或只将微燃机退出运行。三种安排仍在讨论",
+    "reason": "通知明确列出三种仍在讨论的安排，分别对应正常、18-22时并网接口不可用、18-22时微燃机不可用，未确定最终方案。",
+    "schema_valid": true,
+    "evidence_verbatim": true,
+    "attempt": 22
+  },
+  "X05": {
+    "id": "X05",
+    "point": "grid_early",
+    "plausible": [
+      "grid_early",
+      "grid_late"
+    ],
+    "confidence": 0.5,
+    "evidence": "并网接口检修已经确定要做，施工班组只差最后确认开工班次：本调度日02:00—06:00与18:00—22:00二选一，两段都不能据此排除。选中时段内接口不可用，另一时段正常；微燃机全天不受限。",
+    "reason": "通知明确接口检修必定发生，仅在02:00-06:00与18:00-22:00间二选一，且微燃机全天不受限，因此只有grid_early和grid_late为合理候选，无法区分具体班次。",
+    "schema_valid": true,
+    "evidence_verbatim": true,
+    "attempt": 23
+  },
+  "X06": {
+    "id": "X06",
+    "point": "grid_early",
+    "plausible": [
+      "grid_early",
+      "gen_early"
+    ],
+    "confidence": 0.5,
+    "evidence": "本调度日02:00至06:00有一项确定的停用工作，但移交单的设备栏出现两版：一版写并网接口，一版写微燃机。两版尚待值长核实，目前只能确认其中一台停用，另一台正常，不能按两台都停安排",
+    "reason": "通知明确02:00至06:00有确定的停用工作，但设备存在并网接口和微燃机两版矛盾，只能确认其中一台停用另一台正常，因此仅grid_early与gen_early符合时段和单设备停用的可能，无法区分故各0.5置信度首选grid_early。",
+    "schema_valid": true,
+    "evidence_verbatim": true,
+    "attempt": 24
+  },
+  "X07": {
+    "id": "X07",
+    "point": "normal",
+    "plausible": [
+      "normal",
+      "grid_early",
+      "grid_late",
+      "grid_short",
+      "grid_long",
+      "gen_early",
+      "gen_late",
+      "gen_half"
+    ],
+    "confidence": 0,
+    "schema_valid": false,
+    "evidence_verbatim": false,
+    "fallback": "full_public_candidate_set",
+    "attempt": 25
+  },
+  "X08": {
+    "id": "X08",
+    "point": "grid_short",
+    "plausible": [
+      "grid_short",
+      "grid_long"
+    ],
+    "confidence": 0.5,
+    "evidence": "短作业需两小时，完整作业需六小时；具体采用哪项仍待确认，四小时作业方案已被排除。",
+    "reason": "通知明确并网接口自02:00退出，仅剩2小时或6小时作业方案，4小时方案已排除，故不可用时段为02:00-04:00或02:00-08:00，无法确定具体选哪项，首选grid_short但置信度低。",
+    "schema_valid": true,
+    "evidence_verbatim": true,
+    "attempt": 26
+  },
+  "X09": {
+    "id": "X09",
+    "point": "grid_short",
+    "plausible": [
+      "grid_short"
+    ],
+    "confidence": 1.0,
+    "evidence": "现批准的停用时间缩短为02:00—04:00，04:00即可恢复。此次更正没有涉及微燃机，也没有其他新增限制。",
+    "reason": "通知明确将并网接口停用时段更新为02:00–04:00，且声明无涉微燃机及其他限制，因此仅grid_short匹配。",
+    "schema_valid": true,
+    "evidence_verbatim": true,
+    "attempt": 27
+  },
+  "X10": {
+    "id": "X10",
+    "point": "normal",
+    "plausible": [
+      "normal"
+    ],
+    "confidence": 1,
+    "evidence": "原计划在本调度日02:00—06:00退出并网接口的工作已取消，该时段接口保持正常。微燃机亦无停机或降额安排。",
+    "reason": "通知撤销了原工作计划，明确并网接口在02:00—06:00保持正常，且微燃机无停机或降额，随后声明所有设备无新增可用性限制，因此只有正常状态成立。",
+    "schema_valid": true,
+    "evidence_verbatim": true,
+    "attempt": 28
+  },
+  "X11": {
+    "id": "X11",
+    "point": "gen_late",
+    "plausible": [
+      "gen_late"
+    ],
+    "confidence": 1.0,
+    "evidence": "本站经确认的唯一安排是微燃机18:00—22:00停运；本站并网接口全天正常",
+    "reason": "文本明确否定邻站并网接口不可用，本站并网接口全天正常，唯一安排是微燃机18:00至22:00停运，完全匹配gen_late候选。",
+    "schema_valid": true,
+    "evidence_verbatim": true,
+    "attempt": 29
+  },
+  "X12": {
+    "id": "X12",
+    "point": "gen_half",
+    "plausible": [
+      "gen_half"
+    ],
+    "confidence": 1.0,
+    "evidence": "最大出力按400千瓦执行，持续240分钟后恢复正常可用能力...并网接口全天正常",
+    "reason": "通知明确微燃机在02:00至06:00降额至0.4MW且并网接口全天正常，与gen_half描述完全一致。",
+    "schema_valid": true,
+    "evidence_verbatim": false,
+    "attempt": 30
+  }
+}
