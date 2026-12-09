@@ -47,7 +47,7 @@ The default format is OpenAI-compatible Chat Completions. Use `--api-format resp
 
 A full run makes 12 requests, billed by your provider where applicable. Use `--limit 1` for one notice or `--dry-run` to check the configuration without calling the API.
 
-New responses and interpretations go to `outputs/llm/`. They may differ from the saved outputs. To evaluate all 12 new interpretations:
+New responses and interpretations go to `outputs/llm/`. To evaluate all 12 new interpretations:
 
 ```bash
 python runs/R3/confirmation/run_confirmation.py --parser-status outputs/llm/parser_status.csv --output outputs/R3_new_llm
