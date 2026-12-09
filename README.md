@@ -45,8 +45,6 @@ In PowerShell, use `$env:LLM_API_KEY="YOUR_OWN_API_KEY"` instead of `export`. Mo
 
 The default format is OpenAI-compatible Chat Completions. Use `--api-format responses` for a Responses endpoint, or `--chat-token-field max_completion_tokens` if required by your Chat Completions service. Provider-specific APIs need an adapter. Localhost HTTP endpoints are also accepted; a key is optional there.
 
-The paper used `deepseek-v4-pro-260425` at `https://ark.cn-beijing.volces.com/api/v3`, with `--api-format responses` and a 2500-token output limit. This records the experiment setup; it is not a runtime default. Changing the model may change the results.
-
 A full run makes 12 requests, billed by your provider where applicable. Use `--limit 1` for one notice or `--dry-run` to check the configuration without calling the API.
 
 New responses and interpretations go to `outputs/llm/`. They may differ from the saved outputs. To evaluate all 12 new interpretations:
