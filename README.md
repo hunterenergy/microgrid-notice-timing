@@ -34,14 +34,20 @@ New results are saved in `outputs/`.
 
 ## Run the LLM again
 
-Use **your own**  API key and an account with access to LLM.  Set `ARK_API_KEY` in your environment:
+Choose your model and API base URL, and use your own API key. There is no default model or provider:
 
 ```bash
-export ARK_API_KEY="YOUR_OWN_API_KEY"
-python run_llm.py
+export LLM_API_KEY="YOUR_OWN_API_KEY"
+python run_llm.py --model YOUR_MODEL_ID --base-url https://YOUR_PROVIDER/v1
 ```
 
-In PowerShell, use `$env:ARK_API_KEY="YOUR_OWN_API_KEY"` instead of `export`. A full run makes 12 requests charged to your account. Use `--limit 1` for one notice or `--dry-run` to check inputs without calling the API. `--model` and `--base-url` can override the defaults.
+In PowerShell, use `$env:LLM_API_KEY="YOUR_OWN_API_KEY"` instead of `export`. Model and base URL can also be set through `LLM_MODEL` and `LLM_BASE_URL`.
+
+The default format is OpenAI-compatible Chat Completions. Use `--api-format responses` for a Responses endpoint, or `--chat-token-field max_completion_tokens` if required by your Chat Completions service. Provider-specific APIs need an adapter. Localhost HTTP endpoints are also accepted; a key is optional there.
+
+The paper used `deepseek-v4-pro-260425` at `https://ark.cn-beijing.volces.com/api/v3`, with `--api-format responses` and a 2500-token output limit. This records the experiment setup; it is not a runtime default. Changing the model may change the results.
+
+A full run makes 12 requests, billed by your provider where applicable. Use `--limit 1` for one notice or `--dry-run` to check the configuration without calling the API.
 
 New responses and interpretations go to `outputs/llm/`. They may differ from the saved outputs. To evaluate all 12 new interpretations:
 

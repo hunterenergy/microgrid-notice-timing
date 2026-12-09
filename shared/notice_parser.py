@@ -5,8 +5,6 @@ The scheduling experiments read semantic_cache_independent.json and make no API 
 import json
 import re
 
-MODEL = "deepseek-v4-pro-260425"
-
 def rule_parse(notice, scenes):
     text=notice["text"]
     candidates=notice["candidates"]
