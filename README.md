@@ -1,67 +1,54 @@
 # Microgrid notice timing
 
-Code and data for the microgrid notice-timing experiments. Run the commands from the repository root. The scheduling commands use saved LLM interpretations and do not need an API key.
+## Dependencies
 
-## Single-bus experiments
-
-Use Python 3.13 in a fresh environment:
+### Single-bus · Python 3.13
 
 ```bash
 python -m pip install -r requirements.txt
+```
+
+### Network · separate Python 3.12 environment
+
+```bash
+python -m pip install -r requirements-network.txt
+```
+
+## Model and API key
+
+Bash:
+
+```bash
+export LLM_MODEL="YOUR_MODEL_ID"
+export LLM_BASE_URL="https://YOUR_PROVIDER/v1"
+export LLM_API_KEY="YOUR_OWN_API_KEY"
+```
+
+PowerShell:
+
+```powershell
+$env:LLM_MODEL="YOUR_MODEL_ID"
+$env:LLM_BASE_URL="https://YOUR_PROVIDER/v1"
+$env:LLM_API_KEY="YOUR_OWN_API_KEY"
+```
+
+## Experiments
+
+### Saved interpretations
+
+```bash
 python runs/R3/confirmation/run_confirmation.py
 python runs/R3/confirmation/run_cost_sensitivity.py --battery-cost 190
 python runs/R3/confirmation/run_cost_sensitivity.py --battery-cost 760
 python runs/R7/confirmation_time/run.py
-```
-
-## Network experiments
-
-Check the archived results without a solver:
-
-```bash
-python runs/R6/combined_v1/confirmation/reproduce.py --verify
-```
-
-For a new network run, use a separate Python 3.12 environment:
-
-```bash
-python -m pip install -r requirements-network.txt
-python runs/R6/combined_v1/confirmation/reproduce.py --smoke
 python runs/R6/combined_v1/confirmation/reproduce.py --execute
 ```
 
-New results are saved in `outputs/`.
-
-## Run the LLM again
-
-Choose your model and API base URL, and use your own API key. There is no default model or provider:
+### New interpretations
 
 ```bash
-export LLM_API_KEY="YOUR_OWN_API_KEY"
-python run_llm.py --model YOUR_MODEL_ID --base-url https://YOUR_PROVIDER/v1
-```
-
-In PowerShell, use `$env:LLM_API_KEY="YOUR_OWN_API_KEY"` instead of `export`. Model and base URL can also be set through `LLM_MODEL` and `LLM_BASE_URL`.
-
-The default format is OpenAI-compatible Chat Completions. Use `--api-format responses` for a Responses endpoint, or `--chat-token-field max_completion_tokens` if required by your Chat Completions service. Provider-specific APIs need an adapter. Localhost HTTP endpoints are also accepted; a key is optional there.
-
-A full run makes 12 requests, billed by your provider where applicable. Use `--limit 1` for one notice or `--dry-run` to check the configuration without calling the API.
-
-New responses and interpretations go to `outputs/llm/`. To evaluate all 12 new interpretations:
-
-```bash
+python run_llm.py --api-format chat  # chat or responses
 python runs/R3/confirmation/run_confirmation.py --parser-status outputs/llm/parser_status.csv --output outputs/R3_new_llm
 python runs/R7/confirmation_time/run.py --parser-status outputs/llm/parser_status.csv --output outputs/R7_new_llm
+python runs/R6/combined_v1/confirmation/reproduce.py --execute --semantic-cache outputs/llm/semantic_cache.json --output outputs/network_new_llm
 ```
-
-For the network experiment, add `--semantic-cache outputs/llm/semantic_cache.json` to its `--execute` command in the network environment.
-
-## Figures
-
-With the first environment and Times New Roman installed:
-
-```bash
-python figures/paper/plot_fig3.py
-```
-
-Replace `3` with any number from `2` to `7`.  Exported figures are in `figures/paper/images/`.
